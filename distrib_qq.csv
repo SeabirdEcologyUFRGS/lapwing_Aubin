@@ -1,0 +1,1013 @@
+﻿Ponto,Mes,Data,Rua,Numero,Latitude,Longitude,Adultos,Ovos,Jovens,Pavimento,Pontuacao_bruta,Trafego
+152,ago,06/08/2024,R. Torres,5,-29.95416,-50.133825,2,NA,NA,Asfalto,4,3
+119,dez,20/12/2024,R. Santa Maria com rio pardo,NA,-29.972457,-50.135792,2,NA,NA,Bloquete,3,2
+131,mar,24/03/2025,R. Castelo BRanco,10,-29.97066,-50.119565,3,NA,NA,Asfalto,4,3
+133,fev,27/02/2025,R. Dom Pedrito,17,-29.97445,-50.131342,1,NA,NA,Pedra quebrada,1,1
+145,mar,24/03/2025,Av. Porto Alegre,22,-29.976953,-50.13608,1,NA,NA,Asfalto,5,4
+118,dez,20/12/2024,R. Santa Maria,255,-29.978298,-50.134622,1,NA,NA,Bloquete,3,2
+93,ago,02/08/2024,Av Carazinho,33,-29.957812,-50.113935,2,NA,NA,Pedra quebrada,2,1
+57,fev,25/02/2025,R. Alegrete,35,-29.978563,-50.12698,1,NA,NA,Asfalto,4,3
+149,nov,18/11/2024,R. SÃ£o leopoldo,41,-29.977923,-50.130425,1,NA,NA,Pedra quebrada,2,1
+1,set,23/09/2024,Av. Rio Grande (residencial Bela Vista),NA,-29.980648,-50.131237,3,NA,1,Asfalto,6,4
+117,ago,02/08/2024,R. Dom pedrito,58,-29.97429,-50.130528,2,NA,NA,Pedra quebrada,1,1
+60,fev,25/02/2025,R. Montenegro,65,-29.976767,-50.12883,2,NA,NA,Pedra quebrada,2,1
+143,nov,18/11/2024,Av. Porto alegre,73,-29.977515,-50.135943,1,NA,NA,Asfalto,5,4
+2,set,23/09/2024,Av. Rio Grande (em frente ao beach burguer),NA,-29.978897,-50.127653,2,NA,2,Asfalto,6,4
+124,mar,24/03/2025,R. SÃ£o Gabriel,75,-29.971565,-50.126007,1,NA,NA,Pedra quebrada,2,1
+99,nov,17/11/2024,R. Erechim com Rio pardo,77,-29.973392,-50.131305,2,NA,NA,Asfalto,4,3
+107,set,25/09/2024,R. Santa Cruz,223,-29.978607,-50.130207,1,NA,NA,Pedra quebrada,2,1
+153,mar,24/03/2025,R. Novo hamburgo,79,-29.977225,-50.12992,2,NA,NA,Pedra quebrada,2,1
+81,mar,24/03/2025,R. TupanciretÃ£,80,-29.97313,-50.12974,2,NA,NA,Pedra quebrada,2,1
+56,fev,25/02/2025,R. BagÃ©,82,-29.971915,-50.12524,8,NA,NA,Pedra quebrada,2,1
+58,mar,24/03/2025,R. BagÃ©,82,-29.97183,-50.125258,1,NA,NA,Pedra quebrada,2,1
+51,fev,25/02/2025,R. Esteio,88,-29.97162,-50.127073,1,NA,NA,Pedra quebrada,2,1
+56,mar,24/03/2025,R. Esteio,88,-29.971603,-50.12712,3,NA,NA,Pedra quebrada,2,1
+89,ago,02/08/2024,R. Bom Jesus,98,-29.956753,-50.130287,2,NA,NA,Asfalto,4,3
+11,fev,25/02/2025,R. Em L (alvorada),100,-29.96995,-50.119287,3,NA,NA,Bloquete,2,1
+111,dez,20/12/2024,Av. Porto alegre,194,-29.976613,-50.133883,2,NA,1,Asfalto,5,4
+72,dez,19/12/2024,R. Sobradinho,190,-29.967625,-50.133178,3,2,NA,Asfalto,4,3
+62,out,15/10/2024,R. BagÃ©,309,NA,NA,2,NA,3,Pedra quebrada,2,1
+73,dez,19/12/2024,R. Lagoa vermelha,1589,-29.968948,-50.132897,2,NA,NA,Pedra quebrada,2,1
+64,ago,02/08/2024,R. esteio,112,-29.960735,-50.122877,2,NA,NA,Pedra quebrada,2,1
+96,mar,24/03/2025,R. Lagoa Vermelha,112,-29.97296,-50.132125,2,NA,NA,Pedra quebrada,2,1
+108,set,25/09/2024,R. Cachoeira do sul,77,-29.978453,-50.134478,1,NA,NA,Bloquete,3,2
+33,out,14/10/2024,Av. Rio grande,2867,NA,NA,2,NA,2,Asfalto,6,4
+132,nov,17/11/2024,R. Cruz alta,120,-29.975067,-50.130085,2,NA,1,Bloquete,3,2
+156,out,18/10/2024,Av. Tramandai,540,-29.968332,-50.137535,1,NA,NA,Asfalto,6,4
+104,set,25/09/2024,R. SÃ£o leopoldo,117,-29.978417,-50.129475,2,NA,NA,Pedra quebrada,2,1
+6,nov,15/11/2024,R. Rolante,124,-29.974925,-50.12018,2,NA,NA,Bloquete,3,2
+154,out,18/10/2024,R. Rio pardo,611,-29.973228,-50.1362,2,NA,NA,Asfalto,4,3
+78,nov,16/11/2024,R. BagÃ©,124,-29.971533,-50.125092,2,NA,2,Pedra quebrada,2,1
+102,fev,26/02/2026,R. Erechim,132,-29.972817,-50.131395,1,NA,NA,Pedra quebrada,2,1
+153,out,18/10/2024,Av. Santa Rosa com Santa MAria,NA,-29.969413,-50.136077,2,NA,NA,Asfalto,5,4
+32,mar,24/03/2025,R. Uruguaiana,133,-29.972718,-50.122865,3,NA,NA,Pedra quebrada,2,1
+91,fev,26/02/2025,R. TupanciretÃ£,136,-29.97261,-50.129827,2,NA,NA,Pedra quebrada,2,1
+71,dez,19/12/2024,R. Sobradinho,NA,-29.965692,-50.132378,2,NA,NA,Asfalto,4,3
+1,nov,15/11/2024,Av. Rio Grande,140,-29.980568,-50.131302,3,4,NA,Asfalto,6,4
+157,out,18/10/2024,R. Andina com Tramandai,NA,-29.961892,-50.135845,2,NA,NA,Bloquete,3,2
+80,fev,26/02/2025,R. CanguÃ§u,142,-29.972765,-50.128947,2,NA,NA,Pedra quebrada,2,1
+74,dez,19/12/2024,R. Lagoa vermelha,798,-29.966893,-50.132065,2,NA,1,Pedra quebrada,2,1
+65,fev,25/02/2025,R. GravataÃ­,144,-29.975045,-50.12826,1,NA,NA,Pedra quebrada,2,1
+119,ago,02/08/2024,R. Erechim,144,-29.972723,-50.13136,1,NA,NA,Pedra quebrada,2,1
+7,jul,26/07/2024,R. Julio de Castilhos,147,-29.97422362,-50.12056076,2,NA,NA,Pedra quebrada,2,1
+68,mar,24/03/2025,R. CanguÃ§u,147,-29.972557,-50.128975,2,NA,NA,Pedra quebrada,2,1
+143,ago,06/08/2024,R. Pelotas,148,-29.979218,-50.133462,1,NA,NA,Pedra quebrada,2,1
+157,mar,24/03/2025,R. Caxias,148,-29.976517,-50.125685,1,NA,NA,Pedra quebrada,2,1
+133,nov,17/11/2024,R. GRavataÃ­,153,-29.97494,-50.128027,2,NA,NA,Pedra quebrada,2,1
+139,ago,06/08/2024,R. GravataÃ­,153,-29.974883,-50.127867,2,NA,NA,Pedra quebrada,2,1
+156,mar,24/03/2025,R. GRavataÃ­,153,-29.974835,-50.127587,3,NA,NA,Pedra quebrada,2,1
+54,ago,02/08/2024,R. DAvi canabarro,154,-29.962693,-50.12149,2,NA,NA,Pedra quebrada,2,1
+148,out,17/10/2024,R. SÃ£o sebastiÃ£o do CaÃ­,1082,-29.974023,-50.135682,1,NA,NA,Bloquete,3,2
+155,out,18/10/2024,R. Santa MAria,174,-29.978292,-50.134612,2,NA,2,Bloquete,3,2
+154,nov,18/11/2024,R. Pelotas,154,-29.979235,-50.133395,2,NA,NA,Pedra quebrada,2,1
+120,dez,20/12/2024,Beco do Ivo (final),NA,-29.949347,-50.13205,2,NA,NA,Chao batido,1,1
+109,set,25/09/2024,R. Santa MAria,75,-29.978272,-50.134648,2,NA,NA,Bloquete,3,2
+125,nov,17/11/2024,Av. Garibaldi,161,-29.96274,-50.131475,1,NA,NA,Asfalto,5,4
+161,out,18/10/2024,Av. Porto Alegre,203,-29.976562,-50.133857,2,NA,1,Bloquete,5,4
+140,ago,06/08/2024,R. Caxias,168,-29.976502,-50.125765,2,NA,NA,Pedra quebrada,2,1
+41,ago,02/08/2024,R. uruguaiana,169,-29.972312,-50.122712,2,NA,NA,Pedra quebrada,2,1
+149,ago,06/08/2024,R. Porto Alegre,171,-29.976955,-50.135252,3,NA,NA,Asfalto,5,4
+149,out,17/10/2024,R. SÃ£o sebastiÃ£o do CaÃ­,825,-29.974033,-50.133402,3,NA,NA,Pedra quebrada,2,1
+157,nov,18/11/2024,R. Santa Maria,174,-29.978235,-50.13464,2,NA,2,Bloquete,3,2
+150,nov,18/11/2024,R. SÃ£o sebastiÃ£o do caÃ­,182,-29.978418,-50.131205,3,NA,NA,Pedra quebrada,2,1
+118,ago,02/08/2024,R. Cruz alta,186,-29.974887,-50.130127,2,NA,NA,Bloquete,3,2
+70,dez,19/12/2024,R. Sobradinho,1458,-29.964608,-50.131895,2,NA,2,Asfalto,4,3
+55,nov,16/11/2024,R. Davi Canabarro,192,-29.962128,-50.12124,2,NA,1,Pedra quebrada,2,1
+78,dez,19/12/2024,R. GetÃºlio Vargas,712,-29.968313,-50.13183,2,NA,NA,Bloquete,3,2
+105,set,25/09/2024,R. SÃ£ sebastiÃ£o do caÃ­,250,-29.978172,-50.131062,2,NA,NA,Pedra quebrada,2,1
+156,nov,18/11/2024,Av. Santa Rosa,195,-29.969385,-50.136368,1,NA,NA,Asfalto,5,4
+112,dez,20/12/2024,R. Pelotas com porto alegre,NA,-29.976808,-50.131815,2,NA,NA,Pedra quebrada,2,1
+99,set,25/09/2024,Av. Porto Alegre,217,-29.97711,-50.134003,1,NA,NA,Asfalto,5,4
+103,set,25/09/2024,R. Monte Negro,200,-29.976378,-50.125987,1,NA,NA,Pedra quebrada,2,1
+100,set,25/09/2024,Av. Porto Alegre,763,-29.976238,-50.128408,2,NA,NA,Asfalto,5,4
+144,mar,24/03/2025,Av. Porto Alegre,201,-29.976762,-50.134045,3,NA,NA,Asfalto,5,4
+66,fev,25/02/2025,Av. Porto Alegre,203,-29.976765,-50.13412,3,NA,NA,Asfalto,5,4
+148,ago,06/08/2024,R. Porto Alegre,203,-29.976757,-50.134118,1,NA,NA,Asfalto,5,4
+110,out,16/10/2024,R. Sobradinho,230,-29.967573,-50.133188,2,4,NA,Asfalto,4,3
+141,mar,24/03/2025,R. Campo Bom,204,-29.971817,-50.135897,1,NA,NA,Asfalto,4,3
+158,nov,18/11/2024,R. Campo Bom,204,-29.971815,-50.136035,2,NA,2,Asfalto,4,3
+59,ago,02/08/2024,R. SÃ£o Gabriel,206,-29.970527,-50.125605,2,NA,NA,Pedra quebrada,2,1
+103,out,16/10/2024,R. GetÃºlio Vargas,601,-29.9688,-50.132858,2,NA,NA,Pedra quebrada,2,1
+109,out,16/10/2024,R. Sobradinho,1336,-29.965695,-50.132383,1,NA,1,Asfalto,4,3
+109,fev,26/02/2033,R. Sobradinho,212,-29.967697,-50.133258,2,NA,NA,Asfalto,4,3
+59,fev,25/02/2025,Santa Cruz,216,-29.978638,-50.130195,1,NA,NA,Pedra quebrada,2,1
+110,set,25/09/2024,R. Santa MAria,477,-29.975557,-50.135293,2,NA,NA,Bloquete,3,2
+106,set,25/09/2024,R. Pelotas,572,-29.97538,-50.132693,1,NA,NA,Asfalto,4,3
+54,nov,16/11/2024,R. Davi Canabarro,224,-29.96168,-50.121177,2,NA,1,Pedra quebrada,2,1
+79,dez,19/12/2024,R. erechim,312,-29.971263,-50.131628,3,NA,NA,Pedra quebrada,2,1
+161,mar,24/03/2025,R. Cruz Alta,225,-29.974432,-50.130247,4,NA,NA,Bloquete,3,2
+62,fev,25/02/2025,R. Novo hamburgo,227,-29.977782,-50.128518,2,NA,NA,Pedra quebrada,2,1
+133,out,17/10/2024,Av. Santa Rosa,520,-29.969068,-50.132328,1,NA,NA,Asfalto,5,4
+111,nov,17/11/2024,R. Sobradinho (frente ginÃ¡sio,230,-29.967443,-50.133302,4,NA,1,Asfalto,4,3
+144,nov,18/11/2024,Av. Porto alegre,237,-29.976993,-50.133672,1,NA,1,Asfalto,5,4
+141,ago,06/08/2024,R. Santo AntÃ´nio,238,-29.97442,-50.129102,2,NA,NA,Pedra quebrada,2,1
+5,set,23/09/2024,Rua rolante,124,-29.97509,-50.120353,2,NA,NA,Bloquete,3,2
+55,mar,24/03/2025,R. MuÃ§um,247,-29.970165,-50.127073,4,NA,NA,Pedra quebrada,2,1
+101,set,25/09/2024,R. SAnto AntÃ´nio,160,-29.975053,-50.130002,2,NA,3,Pedra quebrada,2,1
+102,set,25/09/2024,R. SAnto AntÃ´nio,603,-29.974377,-50.125643,1,NA,NA,Pedra quebrada,2,1
+108,out,16/10/2024,R. Sobradinho,1400,-29.96504,-50.132283,4,1,NA,Asfalto,4,3
+69,dez,19/12/2024,R. Herval,1526,-29.961512,-50.131448,2,NA,NA,Asfalto,4,3
+105,ago,02/08/2024,R. Marau,256,-29.971862,-50.12752,2,NA,NA,Pedra quebrada,2,1
+9,fev,25/02/2025,R. Julio de castilhos,260,,,2,NA,NA,Pedra quebrada,2,1
+12,nov,15/11/2024,R. Julio de Castilhos,260,-29.97316,-50.120038,1,NA,3,Pedra quebrada,2,1
+103,mar,24/03/2025,R. Sobradinho (ginÃ¡sio),260,-29.966947,-50.132975,3,NA,NA,Asfalto,4,3
+53,ago,02/08/2024,R. DAvi canabarro,264,-29.961377,-50.120963,2,NA,NA,Pedra quebrada,2,1
+64,fev,25/02/2025,R. Santo antÃ´nio,267,-29.974148,-50.128437,2,NA,NA,Pedra quebrada,2,1
+100,nov,17/11/2024,R. Erechim,268,-29.971813,-50.131555,2,NA,NA,Pedra quebrada,2,1
+1,dez,17/12/2024,Av. Rio Grande (prox. churrascaaria almar),140,-29.980625,-50.131403,3,NA,2,Asfalto,6,4
+75,dez,19/12/2024,R. Lagoa vermelha,995,-29.965122,-50.131282,1,NA,NA,Bloquete,3,2
+4,nov,15/11/2024,Av. Beira Mar,272,-29.973742,-50.118755,3,4,NA,Asfalto,6,4
+158,out,18/10/2024,Beco do Ivo (terreno baldio),NA,-29.949923,-50.132257,4,NA,1,Chao batido,1,1
+45,mar,24/03/2025,R. Passo fundo,274,-29.972327,-50.123638,2,NA,NA,Pedra quebrada,2,1
+49,ago,02/08/2024,R. IraÃ­,276,-29.97083,-50.12394,2,NA,4,Pedra quebrada,2,1
+103,fev,26/02/2027,R. Lagoa Vermelha,277,-29.971545,-50.132313,2,NA,1,Pedra quebrada,2,1
+128,out,17/10/2024,Av. Nova PetrÃ³polis,800,-29.966613,-50.131935,2,3,NA,Pedra quebrada,2,1
+114,dez,20/12/2024,R. SÃ£o sebastiÃ£o do caÃ­,225,-29.978287,-50.131108,2,NA,NA,Pedra quebrada,2,1
+95,mar,24/03/2025,R. Erechim,282,-29.971662,-50.13157,3,NA,NA,Pedra quebrada,2,1
+113,dez,20/12/2024,R. SÃ£o sebastiÃ£o do caÃ­,350,-29.976727,-50.131048,2,NA,1,Pedra quebrada,2,1
+100,ago,02/08/2024,R. MuÃ§um,287,-29.969638,-50.127215,3,NA,3,Pedra quebrada,2,1
+159,mar,24/03/2025,R. Santa Cruz,287,-29.978217,-50.129988,3,NA,NA,Pedra quebrada,2,1
+66,nov,16/11/2024,R. MArau (pracinha),288,-29.97176,-50.127518,2,NA,4,Pedra quebrada,2,1
+6,jul,26/07/2024,R. Taquara,298,-29.97348136,-50.11880402,3,NA,NA,Asfalto,4,3
+147,out,17/10/2024,R. Pelotas,384,-29.977858,-50.131923,1,NA,NA,Pedra quebrada,2,1
+73,nov,16/11/2024,R. MuÃ§um (pracinha),301,-29.969528,-50.127202,2,NA,2,Pedra quebrada,2,1
+101,out,16/10/2024,R. GetÃºlio Vargas,699,-29.968413,-50.131888,2,NA,2,Bloquete,3,2
+114,fev,26/02/2025,Av. NÃ£o me toque,303,-29.95453,-50.114782,1,NA,NA,Pedra quebrada,3,2
+160,out,18/10/2024,Av. Paraguassu (ao lado da Prati),NA,-29.957025,-50.131762,1,NA,1,Asfalto,7,5
+8,jul,26/07/2024,R. Julio de Castilhos,310,-29.97269537,-50.11975685,2,NA,NA,Pedra quebrada,2,1
+80,dez,19/12/2024,R. Cruz alta,450,-29.971532,-50.13078,3,NA,NA,Bloquete,3,2
+2,nov,15/11/2024,Av. Rio Grande,316,-29.979715,-50.129557,2,4,NA,Asfalto,6,4
+102,out,16/10/2024,R. GetÃºlio Vargas,206,-29.972288,-50.131452,2,NA,2,Pedra quebrada,2,1
+53,nov,16/11/2024,R. Davi Canabarro,318,-29.96056,-50.120657,2,NA,NA,Pedra quebrada,2,1
+46,nov,16/11/2024,R. Passo Fundo,322,-29.971952,-50.123498,2,NA,1,Pedra quebrada,2,1
+41,fev,25/02/2025,R. IraÃ­,326,-29.970102,-50.123945,2,NA,NA,Pedra quebrada,2,1
+3,set,23/09/2024,Av. Beira Mar,248,-29.97424,-50.118622,2,NA,2,Asfalto,6,4
+148,nov,18/11/2024,Rua Santa cruz do sul,336,-29.977595,-50.129657,1,NA,NA,Pedra quebrada,2,1
+77,dez,19/12/2024,R. GetÃºlio Vargas,932,-29.965655,-50.130682,1,NA,1,Bloquete,3,2
+111,fev,26/02/2035,R. Canoas,340,-29.953867,-50.129642,2,NA,NA,Asfalto,4,3
+105,mar,24/03/2025,R. Canoas (pracinha),341,-29.9538,-50.129172,3,NA,NA,Asfalto,4,3
+116,nov,17/11/2024,R. Bom jesus,341,-29.953893,-50.129322,3,1,1,Asfalto,4,3
+132,fev,27/02/2025,R. Davi Canabarro,345,-29.96035,-50.120543,2,NA,NA,Pedra quebrada,2,1
+32,set,24/09/2024,R. Santana,1729,-29.9739,-50.123072,2,NA,NA,Pedra quebrada,2,1
+115,dez,20/12/2024,R. Cruz alta,285,-29.973957,-50.130385,2,NA,NA,Bloquete,3,2
+84,dez,19/12/2024,R. TupanciretÃ£,650,-29.9684,-50.1302,2,NA,NA,Bloquete,3,2
+90,nov,16/11/2024,R. TupanciretÃ£,356,-29.970962,-50.130115,2,NA,1,Bloquete,3,2
+165,mar,24/03/2025,Davi Canabarro,356,-29.960503,-50.120558,2,NA,NA,Pedra quebrada,2,1
+33,mar,24/03/2025,R. Uruguaiana,359,-29.97059,-50.122297,4,NA,NA,Pedra quebrada,2,1
+30,set,24/09/2024,R. SÃ£o borja,643,-29.97326,-50.121577,4,4,NA,Asfalto,4,3
+98,set,24/09/2024,R. Rio pardo,1633,-29.973158,-50.126613,1,NA,NA,Asfalto,4,3
+100,dez,20/12/2024,Av. Nova petrÃ³polis,1111,-29.966557,-50.130098,2,NA,NA,Pedra quebrada,2,1
+159,out,18/10/2024,Beco da servidÃ£o,NA,-29.948905,-50.131438,1,NA,NA,Chao batido,1,1
+154,mar,24/03/2025,R. Santo AntÃ´nio,370,-29.974057,-50.12794,1,NA,NA,Pedra quebrada,2,1
+10,set,24/09/2024,R. Santo Ã‚ngelo,754,-29.972993,-50.120655,1,NA,NA,Pedra quebrada,2,1
+111,ago,02/08/2024,R. CanguÃ§u,378,-29.970978,-50.129275,2,NA,NA,Pedra quebrada,2,1
+1,out,14/10/2024,Av. Rio Grande (Churrascaria Almar/ bela vista),NA,-29.980803,-50.131425,2,NA,1,Asfalto,6,4
+97,set,24/09/2024,R. Bento GonÃ§alves,2011,-29.972395,-50.120123,2,NA,NA,Asfalto,4,3
+52,ago,02/08/2024,R. DAvi canabarro,392,-29.95986,-50.120347,2,NA,NA,Pedra quebrada,2,1
+138,ago,06/08/2024,R. Santa Cruz do Sul,396,-29.977238,-50.129258,2,NA,NA,Pedra quebrada,2,1
+159,nov,18/11/2024,R. Santa Maria,404,-29.976062,-50.1352,2,NA,NA,Bloquete,3,2
+153,nov,18/11/2024,R. Pelotas,409,-29.977482,-50.131862,2,NA,NA,Pedra quebrada,2,1
+111,out,16/10/2024,R. Herval,1690,-29.961168,-50.131263,2,NA,NA,Asfalto,4,3
+55,fev,25/02/2025,R. BagÃ©,420,-29.968678,-50.124695,3,NA,NA,Pedra quebrada,2,1
+134,nov,17/11/2024,R. Novo hamburgo,423,-29.977713,-50.1266,1,NA,NA,Pedra quebrada,2,1
+150,out,17/10/2024,R. SÃ£o sebastiÃ£o do CaÃ­,541,-29.975732,-50.131248,1,NA,NA,Pedra quebrada,2,1
+79,nov,16/11/2024,R. CanguÃ§u,425,-29.970298,-50.129373,2,NA,NA,Pedra quebrada,2,1
+115,out,16/10/2024,R. Canoas (POSTO JAM/ASSUM),NA,-29.955445,-50.130973,2,NA,NA,Asfalto,4,3
+5,fev,25/02/2025,R. Rolante,428,-29.972992,-50.119162,2,NA,NA,Bloquete,3,2
+33,set,24/09/2024,R. Uruguaiana,201,-29.97201,-50.122625,2,NA,NA,Pedra quebrada,2,1
+58,ago,02/08/2024,R. BagÃ©,432,-29.968553,-50.124715,1,NA,NA,Pedra quebrada,2,1
+92,fev,26/02/2025,R. Cruz alta,432,-29.971898,-50.130743,1,NA,NA,Bloquete,3,2
+81,dez,19/12/2024,R. Cruz alta,NA,-29.965637,-50.129815,1,NA,NA,Bloquete,3,2
+70,set,24/09/2024,R. TupanciretÃ£,201,-29.971945,-50.129938,2,NA,1,Pedra quebrada,2,1
+148,mar,24/03/2025,R. Pelotas,441,-29.977217,-50.131832,2,NA,NA,Pedra quebrada,2,1
+160,mar,24/03/2025,R. Santa Cruz,445,-29.97702,-50.128975,1,NA,NA,Pedra quebrada,2,1
+39,fev,25/02/2025,R. Passo fundo c/ esquina??,449,-29.971065,-50.12317,4,NA,NA,Pedra quebrada,2,1
+85,dez,19/12/2024,R. TupanciretÃ£,100,-29.97297,-50.129743,1,NA,NA,Pedra quebrada,2,1
+116,ago,02/08/2024,R. Cruz alta,450,-29.971623,-50.130793,3,NA,NA,Bloquete,3,2
+29,set,24/09/2024,R. SÃ£o borja,822,-29.971907,-50.120928,2,NA,NA,Bloquete,3,2
+151,out,17/10/2024,R. SÃ£o sebastiÃ£o do CaÃ­,368,-29.977118,-50.13096,1,NA,NA,Pedra quebrada,2,1
+104,fev,26/02/2028,R. Lagoa Vermelha,455,-29.97012,-50.13258,2,NA,NA,Pedra quebrada,2,1
+90,ago,02/08/2024,R. Canoas,460,-29.953053,-50.128747,2,NA,NA,Asfalto,4,3
+104,mar,24/03/2025,R. Canoas (rÃ¡dio),460,-29.9529,-50.128703,3,NA,NA,Asfalto,4,3
+10,mar,24/03/2025,R. Julio de Castilhos,462,-29.97127,-50.119073,2,NA,NA,Pedra quebrada,2,1
+57,ago,02/08/2024,R. BagÃ©,464,-29.968343,-50.124667,2,NA,NA,Pedra quebrada,2,1
+28,fev,25/02/2025,R uruguaiana,466,-29.970037,-50.122248,1,NA,NA,Pedra quebrada,2,1
+110,nov,17/11/2024,R. Lagoa Vermelha,473,-29.969682,-50.132712,1,NA,NA,Pedra quebrada,2,1
+97,out,15/10/2024,R. Cruz Alta,874,-29.967897,-50.130818,1,NA,NA,Bloquete,3,2
+87,dez,19/12/2024,R. CanguÃ§u com sapiranga,365,-29.970908,-50.129282,2,NA,1,Pedra quebrada,2,1
+90,fev,26/02/2025,R. TupanciretÃ£,475,-29.970192,-50.130243,3,NA,NA,Bloquete,3,2
+36,nov,16/11/2024,R. Uruguaiana,476,-29.969683,-50.122268,1,NA,NA,Pedra quebrada,2,1
+94,ago,02/08/2024,Av. Carazinho,476,-29.957035,-50.1165,1,NA,NA,Pedra quebrada,2,1
+91,nov,16/11/2024,R. R. Cruz alta,477,-29.971632,-50.130752,3,NA,1,Bloquete,3,2
+60,set,24/09/2024,R. Esteio,44,-29.971847,-50.127288,2,NA,2,Pedra quebrada,2,1
+107,out,16/10/2024,R. Sobradinho,1797,-29.961347,-50.130573,2,NA,NA,Asfalto,4,3
+117,nov,17/11/2024,R. Canoas (radio),480,-29.952583,-50.12831,2,3,NA,Asfalto,4,3
+52,nov,16/11/2024,R. Davi Canabarro,485,-29.959583,-50.120262,2,2,NA,Pedra quebrada,2,1
+29,mar,24/03/2025,R. SÃ£o borja,490,-29.974855,-50.122282,10,NA,NA,Asfalto,4,3
+44,mar,24/03/2025,R. Passo fundo,496,-29.97051,-50.123138,2,NA,NA,Pedra quebrada,2,1
+60,ago,02/08/2024,R. SÃ£o Gabriel,497,-29.968267,-50.125478,2,NA,NA,Pedra quebrada,2,1
+66,dez,19/12/2024,R Lagoa vermelha,1590,-29.960085,-50.129183,3,NA,1,Pedra quebrada,2,1
+112,ago,02/08/2024,R. TupanciretÃ£,499,-29.969715,-50.130288,2,NA,NA,Bloquete,3,2
+104,out,16/10/2024,R. Lagoa Vermelha,119,-29.96337,-50.130542,2,NA,NA,Pedra quebrada,2,1
+76,dez,19/12/2024,R. GetÃºlio Vargas,1338,-29.961565,-50.129012,3,NA,NA,Pedra quebrada,2,1
+86,dez,19/12/2024,R. CanguÃ§u,142,-29.972695,-50.12894,1,NA,NA,Pedra quebrada,2,1
+127,mar,24/03/2025,Av. Santa rosa,520,-29.969223,-50.132317,2,NA,NA,Asfalto,5,4
+87,out,15/10/2024,R. TupanciretÃ£,590,-29.968902,-50.130405,1,NA,NA,Bloquete,3,2
+58,fev,25/02/2025,SÃ£o Leopoldo (Beach Burger),522,-29.978743,-50.127805,2,NA,4,Pedra quebrada,2,2
+86,out,15/10/2024,R. TupanciretÃ£,425,-29.970358,-50.130188,1,NA,1,Bloquete,3,2
+141,out,17/10/2024,R. Santo antÃ´nio,120,-29.975175,-50.130097,2,NA,2,Pedra quebrada,2,1
+110,fev,26/02/2034,R. Canoas,528,-29.952467,-50.12831,3,NA,NA,Asfalto,4,3
+129,out,17/10/2024,Av. Nova PetrÃ³polis,1111,-29.966588,-50.129878,2,NA,NA,Bloquete,3,2
+146,mar,24/03/2025,R. SÃ£o SebastiÃ£o,531,-29.975893,-50.13118,1,NA,NA,Pedra quebrada,2,1
+124,out,16/10/2024,Av. Frederico W.,1613,-29.960882,-50.129862,2,NA,NA,Bloquete,4,3
+2,out,14/10/2024,Av. Rio Grande,300,-29.979797,-50.12969,2,NA,NA,Asfalto,6,4
+84,out,15/10/2024,R. CanguÃ§u,415,-29.970335,-50.129388,2,NA,1,Pedra quebrada,2,1
+100,out,16/10/2024,R. GetÃºlio Vargas,1326,-29.96251,-50.129388,1,NA,NA,Bloquete,3,2
+82,mar,24/03/2025,R. Cruz alta,541,-29.9705,-50.130942,1,NA,NA,Bloquete,3,2
+114,out,16/10/2024,R> Bom jesus,251,-29.954163,-50.129322,2,NA,1,Asfalto,4,3
+71,set,24/09/2024,R. Cruz alta,441,-29.971805,-50.13074,3,NA,NA,Bloquete,3,2
+101,fev,26/02/2025,R. Erechim,545,-29.969722,-50.131895,3,NA,NA,Pedra quebrada,2,1
+145,nov,18/11/2024,Av. Porto alegre,550,-29.976588,-50.13078,2,NA,NA,Asfalto,5,4
+142,out,17/10/2024,R. Novo hamburgo,141,-29.977563,-50.129295,1,NA,NA,Pedra quebrada,2,1
+125,fev,26/02/2025,R. Sapiranga,555,-29.971102,-50.131465,1,NA,NA,Bloquete,3,2
+162,mar,24/03/2025,R. dom pedrito,560,-29.973917,-50.128977,2,NA,NA,Pedra quebrada,1,1
+33,nov,16/11/2024,R. SÃ£o Borja,564,-29.974438,-50.122045,1,NA,NA,Asfalto,4,3
+88,dez,19/12/2024,R. CanguÃ§u,768,-29.967162,-50.128845,2,NA,1,Bloquete,3,2
+77,set,24/09/2024,R. Erechim,240,-29.971728,-50.131557,2,NA,NA,Pedra quebrada,2,1
+132,out,17/10/2024,Av. Santa Rosa com alegrete,600,-29.969078,-50.129102,1,NA,NA,Asfalto,5,4
+45,nov,16/11/2024,R. Passo Fundo,575,-29.969708,-50.123155,1,NA,1,Pedra quebrada,2,1
+94,mar,24/03/2025,R. Erechim,575,-29.969707,-50.131923,3,NA,NA,Pedra quebrada,2,1
+42,set,24/09/2024,R. Passo Fundo,362,-29.971587,-50.123318,2,NA,4,Pedra quebrada,2,1
+111,set,25/09/2024,R. Santa MAria,926,-29.971207,-50.13591,1,NA,NA,Bloquete,3,2
+42,ago,02/08/2024,R. passo fundo,590,-29.969732,-50.12311,1,NA,NA,Pedra quebrada,2,1
+43,mar,24/03/2025,R. Passo fundo,590,-29.969525,-50.123125,2,NA,NA,Pedra quebrada,2,1
+85,out,15/10/2024,R. CanguÃ§u,154,-29.972518,-50.128997,1,NA,3,Pedra quebrada,2,1
+151,nov,18/11/2024,R. SÃ£o sebastiÃ£o do caÃ­,594,-29.975168,-50.131515,1,NA,NA,Pedra quebrada,2,1
+96,out,15/10/2024,R. Cruz Alta,1398,-29.962908,-50.1287,1,NA,NA,Bloquete,3,2
+146,out,17/10/2024,Av. Porto Alegre,750,-29.976002,-50.128518,2,4,NA,Asfalto,5,4
+125,ago,02/08/2024,R. Lagoa vermelha,601,-29.96858,-50.132763,2,NA,NA,Pedra quebrada,2,1
+131,fev,27/02/2025,R. Davi Canabarro,601,-29.958652,-50.119848,2,NA,1,Pedra quebrada,2,1
+11,set,24/09/2024,R. Santo Ã‚ngelo,1030,-29.971002,-50.120055,3,NA,NA,Bloquete,3,2
+73,out,15/10/2024,R. Alegrete com Sapiranga,524,-29.970933,-50.128455,1,NA,NA,Asfalto,4,3
+142,ago,06/08/2024,R. Santo AntÃ´nio,603,-29.974403,-50.125603,2,NA,NA,Pedra quebrada,2,1
+142,mar,24/03/2025,R. Rio pardo,603,-29.973247,-50.13619,1,NA,NA,Asfalto,4,3
+48,nov,16/11/2024,R. IraÃ­,604,-29.967703,-50.123708,2,NA,NA,Pedra quebrada,2,1
+67,fev,26/02/2025,R. Marau,605,-29.968947,-50.127983,1,NA,1,Pedra quebrada,2,1
+155,mar,24/03/2025,R. Santo AntÃ´nio,608,-29.974437,-50.125558,1,NA,NA,Pedra quebrada,2,1
+142,nov,17/11/2024,R. Rio Pardo,611,-29.973243,-50.136183,1,NA,NA,Asfalto,4,3
+151,ago,06/08/2024,R. Rio pardo,611,-29.973227,-50.135917,1,NA,NA,Asfalto,4,3
+99,out,16/10/2024,R. GetÃºlio Vargas,1627,-29.960238,-50.128455,3,NA,NA,Bloquete,3,2
+30,ago,02/08/2024,R. sÃ£o borja,612,-29.974258,-50.122032,5,NA,NA,Asfalto,4,3
+78,set,24/09/2024,R. Lagoa vermelha,375,-29.970977,-50.132445,1,NA,NA,Pedra quebrada,2,1
+81,fev,26/02/2025,R. CanguÃ§u,618,-29.968675,-50.129463,2,NA,NA,Pedra quebrada,2,1
+110,ago,02/08/2024,R. CanguÃ§u,618,-29.965688,-50.129508,1,NA,NA,Pedra quebrada,2,1
+113,out,16/10/2024,R. Canoas,480,-29.952785,-50.12823,2,NA,1,Asfalto,4,3
+137,ago,06/08/2024,R. Rio pardo,623,-29.974992,-50.13168,3,NA,NA,Asfalto,6,4
+29,fev,25/02/2025,R uruguaiana,629,-29.967985,-50.122068,1,NA,NA,Pedra quebrada,2,1
+135,nov,17/11/2024,R. Novo hamburgo (esquina R. caxias),629,-29.97683,-50.135103,1,NA,NA,Pedra quebrada,2,1
+104,ago,02/08/2024,R. Marau,635,-29.968668,-50.127843,1,NA,NA,Pedra quebrada,2,1
+151,mar,24/03/2025,R. Novo hamburgo,637,-29.976707,-50.125035,2,NA,NA,Pedra quebrada,2,1
+37,nov,16/11/2024,R. Uruguaiana,638,-29.967758,-50.122028,2,NA,NA,Pedra quebrada,2,1
+62,set,24/09/2024,R. CanguÃ§u,390,-29.970912,-50.129288,2,NA,NA,Pedra quebrada,2,1
+26,fev,25/02/2025,R. SÃ£o borja,643,-29.97507,-50.122388,2,NA,NA,Asfalto,4,3
+34,set,24/09/2024,R. Uruguaiana,359,-29.970713,-50.122388,3,NA,NA,Pedra quebrada,2,1
+69,mar,24/03/2025,R. CanguÃ§u,643,-29.968377,-50.12937,1,NA,NA,Pedra quebrada,2,1
+63,fev,25/02/2025,R. Santo antÃ´nio,648,-29.974925,-50.125013,3,NA,NA,Pedra quebrada,2,1
+136,nov,17/11/2024,R. Santo antÃ´nio,648,-29.974608,-50.125128,2,NA,2,Pedra quebrada,2,1
+80,mar,24/03/2025,R. TupanciretÃ£,649,-29.968298,-50.130222,1,NA,NA,Bloquete,3,2
+89,nov,16/11/2024,R. TupanciretÃ£,649,-29.968357,-50.130202,1,NA,NA,Bloquete,3,2
+82,dez,19/12/2024,R. Cruz alta,197,-29.963142,-50.128787,1,NA,NA,Bloquete,3,2
+123,out,16/10/2024,Av. SÃ£o LuÃ­s,540,-29.95884,-50.128223,1,NA,NA,Asfalto,5,4
+67,nov,16/11/2024,R. MArau,653,-29.968563,-50.127767,2,3,NA,Bloquete,3,2
+56,ago,02/08/2024,R. BagÃ©,662,-29.966415,-50.124228,2,NA,NA,Pedra quebrada,2,1
+34,mar,24/03/2025,R. Uruguaiana,665,-29.96769,-50.122037,1,NA,NA,Pedra quebrada,2,1
+110,dez,20/12/2024,Av. Porto alegre,762,-29.975925,-50.128573,2,1,NA,Asfalto,5,4
+31,set,24/09/2024,Av. Rio Grande,1738,-29.97034,-50.12154,1,NA,NA,Asfalto,6,4
+136,out,17/10/2024,R. Alegrete,573,-29.973682,-50.128007,1,NA,NA,Asfalto,4,3
+20,jul,26/07/2024,R. SÃ£o Miguel,671,-29.96880629,-50.11887823,2,NA,NA,Pedra quebrada,2,1
+88,out,15/10/2024,R. TupanciretÃ£,1269,-29.963193,-50.127972,2,NA,NA,Bloquete,3,2
+59,mar,24/03/2025,R. Marau,687,-29.968098,-50.127592,4,NA,NA,Pedra quebrada,2,1
+28,set,24/09/2024,R. SÃ£o borja,970,-29.970302,-50.120703,1,NA,NA,Bloquete,3,2
+101,nov,17/11/2024,R. GetÃºlio Vargas,690,-29.968548,-50.131928,2,NA,1,Bloquete,3,2
+72,out,15/10/2024,R. Marau,503,-29.969775,-50.127947,1,NA,NA,Pedra quebrada,2,1
+11,mar,24/03/2025,Av. SÃ£o Miguel,701,-29.968575,-50.118838,3,NA,NA,Pedra quebrada,2,1
+105,out,16/10/2024,R. Lagoa Vermelha,1916,-29.957072,-50.127927,2,2,NA,Pedra quebrada,2,1
+137,nov,17/11/2024,Av. Frederico W.,705,-29.96121,-50.128422,1,NA,NA,Bloquete,3,2
+79,ago,02/08/2024,R. Frederico Wesphalen,707,-29.961208,-50.128548,2,NA,NA,Bloquete,3,2
+3,out,14/10/2024,Av. Rio Grande Prox a dimare,NA,-29.978977,-50.127868,1,NA,NA,Asfalto,6,4
+68,dez,19/12/2024,R. Herval,2457,-29.954278,-50.128535,1,NA,NA,Asfalto,4,3
+100,fev,26/02/2024,R. GetÃºlio Vargas,712,-29.968267,-50.13184,2,NA,NA,Bloquete,3,2
+65,dez,19/12/2024,R Lagoa vermelha,1810,-29.95826,-50.128427,1,NA,NA,Pedra quebrada,2,1
+69,set,24/09/2024,R. TupanciretÃ£,428,-29.970278,-50.130245,2,NA,NA,Bloquete,3,2
+93,mar,24/03/2025,R. GetÃºlio Vargas,714,-29.968132,-50.131773,2,NA,NA,Bloquete,3,2
+113,mar,24/03/2025,Av. SÃ£o LuÃ­s,715,-29.95889,-50.12848,4,NA,NA,Asfalto,5,4
+120,ago,02/08/2024,R. GetÃºlio Vargas,715,-29.96825,-50.131757,1,NA,NA,Bloquete,3,2
+160,nov,18/11/2024,Beco do Ivo,715,-29.951023,-50.131612,1,NA,NA,Chao batido,1,1
+51,nov,16/11/2024,R. Davi Canabarro,720,-29.957732,-50.119537,1,NA,1,Pedra quebrada,2,1
+67,dez,19/12/2024,R. Canoas (radio),NA,-29.952282,-50.128097,2,NA,1,Asfalto,4,3
+15,nov,15/11/2024,Av. SÃ£o Miguel,725,-29.968392,-50.118743,2,NA,NA,Pedra quebrada,2,1
+89,dez,19/12/2024,R. CanguÃ§u,1037,-29.964962,-50.127907,2,NA,NA,Bloquete,3,2
+41,set,24/09/2024,R. Passo Fundo,542,-29.970027,-50.123152,1,NA,NA,Pedra quebrada,2,1
+15,jul,26/07/2024,R. Julio de Castilhos,729,-29.96990431,-50.11855746,2,NA,NA,Bloquete,3,2
+109,nov,17/11/2024,R. Lagoa Vermelha,729,-29.967688,-50.132367,2,NA,1,Pedra quebrada,2,1
+11,nov,15/11/2024,R. Julio de Castilhos,730,-29.970003,-50.11857,2,NA,2,Bloquete,3,2
+83,out,15/10/2024,R. CanguÃ§u,1061,-29.964703,-50.127828,2,NA,NA,Bloquete,3,2
+38,fev,25/02/2025,R. Passo fundo,739,-29.968432,-50.123003,3,NA,NA,Pedra quebrada,2,1
+9,set,24/09/2024,R. Julio de castilhos,729,-29.969903,-50.118523,2,NA,NA,Bloquete,3,2
+89,out,15/10/2024,R. TupanciretÃ£ com frederico W.,1435,-29.961935,-50.127497,4,NA,2,Bloquete,4,3
+112,out,16/10/2024,R. Herval,3038,-29.951432,-50.127482,1,NA,3,Asfalto,4,3
+12,set,24/09/2024,R. Alvorada (em L),1162,-29.969672,-50.119613,4,NA,NA,Bloquete,2,1
+126,ago,02/08/2024,R. Herval,754,-29.967427,-50.133697,4,NA,NA,Asfalto,4,3
+2,dez,17/12/2024,Av. Rio Grande (beach burguer),NA,-29.979015,-50.127895,2,NA,3,Asfalto,6,4
+59,set,24/09/2024,R. Esteio,329,-29.969505,-50.126595,3,3,NA,Pedra quebrada,2,1
+76,nov,16/11/2024,R. BagÃ©,768,-29.965178,-50.123782,2,NA,NA,Pedra quebrada,2,1
+64,dez,19/12/2024,R Lagoa vermelha,1890,-29.956837,-50.12788,1,NA,NA,Pedra quebrada,2,1
+80,nov,16/11/2024,R. CanguÃ§u,769,-29.967283,-50.128837,1,NA,NA,Bloquete,3,2
+12,fev,25/02/2025,R. SÃ£o miguel,773,-29.96856,-50.118833,5,NA,NA,Pedra quebrada,2,1
+161,nov,18/11/2024,Beco do Ivo,778,-29.949437,-50.132062,2,NA,NA,Chao batido,1,1
+112,set,25/09/2024,Av. Santa Rosa,195,-29.969457,-50.136187,2,NA,NA,Asfalto,5,4
+54,fev,25/02/2025,R. BagÃ©,785,-29.965083,-50.123785,2,NA,NA,Pedra quebrada,2,1
+115,ago,02/08/2024,R. Cruz alta,789,-29.968717,-50.131143,2,NA,NA,Bloquete,3,2
+137,out,17/10/2024,R. Alegrete,132,-29.977613,-50.127225,1,NA,NA,Asfalto,4,3
+147,mar,24/03/2025,R. SÃ£o SebastiÃ£o,791,-29.974153,-50.132858,3,NA,NA,Pedra quebrada,2,1
+60,dez,19/12/2024,R. GetÃºlio Vargas,1873,-29.958458,-50.127685,3,NA,3,Bloquete,3,2
+106,out,16/10/2024,R. Sobradinho,2009,-29.952827,-50.12716,2,NA,4,Asfalto,4,3
+152,out,17/10/2024,R. Rio Pardo,1574,-29.973113,-50.127088,3,NA,2,Asfalto,4,3
+98,ago,02/08/2024,Av. SÃ£o LuÃ­s,801,-29.959892,-50.124948,2,NA,NA,Asfalto,5,4
+130,ago,02/08/2024,Av. Nova petrÃ³polis,811,-29.966682,-50.12899,2,NA,NA,Bloquete,3,2
+74,nov,16/11/2024,R. Esteio,812,-29.96738,-50.125617,1,NA,NA,Pedra quebrada,2,1
+82,out,15/10/2024,R. CanguÃ§u,1294,-29.962763,-50.127005,3,NA,1,Bloquete,3,2
+96,set,24/09/2024,Av. Santa rosa (eskimÃ³),NA,-29.969077,-50.133535,1,NA,NA,Asfalto,5,4
+153,ago,06/08/2024,R. Beco do Ivo,820,-29.94981,-50.131938,2,NA,NA,Chao batido,1,1
+13,set,24/09/2024,R. SÃ£o miguel,671,-29.968787,-50.118877,1,3,NA,Pedra quebrada,2,1
+72,nov,16/11/2024,R. MuÃ§um,824,-29.966885,-50.126283,2,NA,2,Pedra quebrada,2,1
+90,out,15/10/2024,R. TupanciretÃ£,1621,-29.96043,-50.126857,2,NA,NA,Bloquete,3,2
+68,out,15/10/2024,R. Esteio com MuÃ§um,303,-29.969888,-50.126727,3,NA,2,Pedra quebrada,2,1
+76,set,24/09/2024,R. GetÃºlio Vargas,690,-29.968577,-50.131965,2,3,NA,Bloquete,3,2
+105,fev,26/02/2029,R. Lagoa Vermelha,831,-29.966715,-50.131983,2,NA,NA,Pedra quebrada,2,1
+59,dez,19/12/2024,R. Cruz alta,1624,-29.960377,-50.127663,3,NA,NA,Bloquete,3,2
+102,nov,17/11/2024,R. GetÃºlio Vargas,834,-29.967038,-50.131283,2,NA,NA,Bloquete,3,2
+66,mar,24/03/2025,R. Alegrete,836,-29.970655,-50.128612,3,NA,NA,Asfalto,4,3
+39,ago,02/08/2024,R. uruguaiana,839,-29.966228,-50.121625,2,NA,NA,Pedra quebrada,2,1
+77,nov,16/11/2024,R. BagÃ©,839,-29.968528,-50.124678,3,NA,NA,Pedra quebrada,2,1
+10,fev,25/02/2025,R. Santo Ã‚ngelo,840,-29.97256,-50.120443,1,NA,NA,Bloquete,3,2
+55,set,24/09/2024,R. BagÃ©,453,-29.968462,-50.12466,2,NA,NA,Pedra quebrada,2,1
+143,out,17/10/2024,R. Novo hamburgo,423,-29.97772,-50.126633,2,NA,2,Pedra quebrada,2,1
+16,nov,15/11/2024,Av. SÃ£o Miguel,845,-29.967462,-50.11849,3,3,NA,Pedra quebrada,2,1
+35,nov,16/11/2024,R. SÃ£o Borja,848,-29.971508,-50.120812,2,NA,NA,Bloquete,3,2
+3,nov,15/11/2024,Av. Rio Grande,860,-29.97765,-50.124438,2,4,NA,Asfalto,6,4
+51,ago,02/08/2024,R. davi canabarro,860,-29.956182,-50.118927,2,NA,NA,Pedra quebrada,2,1
+130,out,17/10/2024,Av. Nova PetrÃ³polis com marau,1324,-29.96677,-50.126583,1,3,NA,Bloquete,3,2
+35,mar,24/03/2025,R. Uruguaiana,864,-29.965862,-50.121497,1,NA,NA,Pedra quebrada,2,1
+166,mar,24/03/2025,Davi Canabarro,866,-29.956122,-50.118828,2,NA,NA,Pedra quebrada,2,1
+68,nov,16/11/2024,R. MArau,870,-29.96626,-50.126807,2,NA,1,Bloquete,3,2
+4,out,14/10/2024,Av. Rio Grande (imobiliÃ¡ria costa e silva),652,-29.978542,-50.126498,2,NA,3,Asfalto,6,4
+132,ago,06/08/2024,R. Porto Alegre,875,-29.976175,-50.127608,2,NA,NA,Asfalto,5,4
+31,ago,02/08/2024,R. sÃ£o borja,881,-29.9715,-50.120792,2,NA,NA,Bloquete,3,2
+30,mar,24/03/2025,R. SÃ£o borja,889,-29.971217,-50.120797,2,NA,NA,Bloquete,3,2
+124,ago,02/08/2024,R. Lagoa vermelha,889,-29.96632,-50.131772,2,NA,NA,Pedra quebrada,2,1
+83,dez,19/12/2024,R. TupanciretÃ£,1776,-29.961973,-50.12751,1,NA,NA,Bloquete,3,2
+83,mar,24/03/2025,R. Cruz alta,891,-29.96767,-50.130718,3,NA,NA,Bloquete,3,2
+103,ago,02/08/2024,R. Marau,891,-29.966178,-50.126785,1,NA,NA,Pedra quebrada,2,1
+2,fev,25/02/2025,Av. Rio Grande,892,-29.977602,-50.12448,1,NA,NA,Asfalto,6,4
+2,mar,24/03/2025,Av. Rio grande,892,-29.977467,-50.124338,3,NA,NA,Asfalto,6,4
+109,dez,20/12/2024,Av. Porto alegre,890,-29.975683,-50.127415,2,NA,NA,Asfalto,5,4
+138,out,17/10/2024,R. Montenegro,277,-29.976723,-50.126488,2,NA,4,Pedra quebrada,2,1
+71,out,15/10/2024,R. Marau,1104,-29.965408,-50.126477,2,NA,1,Bloquete,3,2
+27,fev,25/02/2025,R. SÃ£o borja,901,-29.971668,-50.120872,3,NA,NA,Bloquete,3,2
+8,fev,25/02/2025,R. Julio de castilhos,905,-29.967908,-50.117933,3,NA,NA,Pedra quebrada,2,1
+92,mar,24/03/2025,R. GetÃºlio Vargas,912,-29.96592,-50.130858,1,NA,NA,Bloquete,3,2
+90,dez,19/12/2024,R. CanguÃ§u,1167,-29.963508,-50.127322,2,NA,3,Bloquete,3,2
+68,fev,26/02/2025,R. Marau,918,-29.966093,-50.126715,4,NA,NA,Bloquete,3,2
+16,jul,26/07/2024,R. Santo Ã‚ngelo,925,-29.971861,-50.12019608,2,NA,NA,Bloquete,3,2
+58,set,24/09/2024,R. Esteio,713,-29.967947,-50.12585,1,NA,NA,Pedra quebrada,2,1
+8,set,24/09/2024,R. Julio de castilhos,975,-29.967828,-50.117908,2,NA,2,Pedra quebrada,2,1
+95,out,15/10/2024,R. Cruz Alta com av. caxias,1988,-29.957287,-50.126425,3,NA,NA,Bloquete,3,2
+116,dez,20/12/2024,R. Rio Pardo,1538,-29.973098,-50.127243,4,NA,NA,Asfalto,4,3
+52,fev,25/02/2025,R. Esteio,937,-29.965875,-50.124988,1,NA,NA,Pedra quebrada,2,1
+152,nov,18/11/2024,R. Pelotas,937,-29.975033,-50.136265,2,NA,NA,Bloquete,3,2
+79,mar,24/03/2025,R. TupanciretÃ£,944,-29.96598,-50.129223,1,NA,NA,Bloquete,3,2
+14,jul,26/07/2024,R. Julio de Castilhos,945,-29.96769206,-50.11786667,2,NA,NA,Pedra quebrada,2,1
+61,set,24/09/2024,R. SÃ£o gabriel,587,-29.967617,-50.125335,1,NA,1,Pedra quebrada,2,1
+98,out,16/10/2024,R. Cruz ALta,2211,-29.955212,-50.12641,1,NA,NA,Pedra quebrada,2,1
+127,out,16/10/2024,Av. Garibaldi,789,-29.964023,-50.126355,1,NA,2,Asfalto,5,4
+9,mar,24/03/2025,R. Julio de Castilhos,969,-29.970052,-50.118573,4,NA,NA,Pedra quebrada,2,1
+43,set,24/09/2024,R. IraÃ­,613,-29.967592,-50.12372,1,NA,NA,Pedra quebrada,2,1
+14,set,24/09/2024,R. SÃ£o miguel,841,-29.967502,-50.118748,3,4,NA,Pedra quebrada,2,1
+146,nov,18/11/2024,Av. Porto alegre,975,-29.975887,-50.126405,2,3,NA,Asfalto,5,4
+149,mar,24/03/2025,Av. Porto Alegre,975,-29.975925,-50.12643,2,NA,NA,Asfalto,5,4
+99,fev,26/02/2025,R. GetÃºlio Vargas,980,-29.965197,-50.130532,1,NA,NA,Bloquete,3,2
+112,mar,24/03/2025,Av. Caxias com alegrete,982,-29.958,-50.123423,1,NA,NA,Asfalto,5,4
+140,out,17/10/2024,R. Santo antÃ´nio,531,-29.974153,-50.126197,2,NA,NA,Pedra quebrada,2,1
+91,dez,19/12/2024,R. alegrete,1642,-29.965037,-50.12715,3,NA,NA,Bloquete,3,2
+75,nov,16/11/2024,R. Esteio,995,-29.965382,-50.124762,1,NA,NA,Pedra quebrada,2,1
+44,dez,19/12/2024,R. Esteio,112,-29.971813,-50.127103,1,NA,2,Pedra quebrada,2,1
+91,out,15/10/2024,R. TupanciretÃ£,1848,-29.958158,-50.125928,2,NA,2,Bloquete,3,2
+101,ago,02/08/2024,R. MuÃ§um,1000,-29.96522,-50.125557,2,NA,NA,Bloquete,3,2
+103,nov,17/11/2024,R. GetÃºlio Vargas,1004,-29.964945,-50.130373,2,NA,3,Bloquete,3,2
+108,nov,17/11/2024,R. Lagoa Vermelha,1010,-29.965358,-50.131427,1,NA,NA,Bloquete,3,2
+55,dez,19/12/2024,R TupanciretÃ£,1620,-29.960473,-50.126838,2,NA,NA,Bloquete,3,2
+141,nov,17/11/2024,R. Rio Pardo,1021,-29.973547,-50.131685,1,NA,NA,Asfalto,4,3
+37,fev,25/02/2025,R. Passo fundo,1022,-29.966075,-50.122378,3,NA,NA,Pedra quebrada,2,1
+44,nov,16/11/2024,R. Passo Fundo,1022,-29.966088,-50.122448,4,NA,NA,Pedra quebrada,2,1
+84,set,24/09/2024,R. Herval (ginÃ¡sio),NA,-29.967318,-50.133697,3,1,NA,Asfalto,4,3
+17,nov,15/11/2024,Av. SÃ£o Miguel,1037,-29.965913,-50.118,2,3,NA,Bloquete,3,2
+93,dez,19/12/2024,R. marau,912,-29.966153,-50.126782,1,NA,1,Bloquete,3,2
+63,set,24/09/2024,R. CanguÃ§u,741,-29.967282,-50.128887,1,NA,NA,Bloquete,3,2
+40,set,24/09/2024,R. Passo Fundo (altura da alameda),NA,-29.966943,-50.122718,3,NA,NA,Pedra quebrada,2,1
+69,out,15/10/2024,R. Esteio,735,-29.967808,-50.125843,1,NA,NA,Pedra quebrada,2,1
+128,ago,02/08/2024,R. Garibaldi,1043,-29.964677,-50.123928,3,NA,NA,Asfalto,5,4
+121,mar,24/03/2025,Av. Nova petrÃ³polis,1054,-29.96655,-50.130938,1,NA,NA,Bloquete,3,2
+81,out,15/10/2024,R. CanguÃ§u,1720,-29.959915,-50.125798,1,NA,3,Bloquete,3,2
+13,jul,26/07/2024,R. Julio de Castilhos,1063,-29.96693617,-50.11760786,2,NA,NA,Pedra quebrada,2,1
+109,ago,02/08/2024,R. CanguÃ§u,1070,-29.96456,-50.127755,2,NA,NA,Bloquete,3,2
+139,out,17/10/2024,R. Santo antÃ´nio,603,-29.974355,-50.125643,2,NA,3,Pedra quebrada,2,1
+79,set,24/09/2024,R. Lagoa vermelha,831,-29.966805,-50.131975,2,NA,NA,Pedra quebrada,2,1
+61,out,15/10/2024,R. Santana,1489,-29.972523,-50.125522,3,NA,NA,Pedra quebrada,2,1
+94,out,15/10/2024,R. Cruz Alta,2264,-29.954765,-50.125448,1,NA,NA,Pedra quebrada,2,1
+13,nov,15/11/2024,R. Santo Ã‚ngelo,1080,-29.970632,-50.119948,4,NA,NA,Asfalto,4,3
+67,out,15/10/2024,R. SÃ£o Gabriel,537,-29.96774,-50.12538,2,NA,1,Pedra quebrada,2,1
+22,set,24/09/2024,R. Santo Ã‚ngelo,1580,-29.96679,-50.119273,2,NA,1,Bloquete,3,2
+89,fev,26/02/2025,R. TupanciretÃ£,1089,-29.964513,-50.128585,1,NA,NA,Bloquete,3,2
+80,out,15/10/2024,R. CanguÃ§u,1889,-29.958503,-50.125243,1,NA,NA,Bloquete,3,2
+49,nov,16/11/2024,R. IraÃ­,1097,-29.962347,-50.122043,2,NA,1,Pedra quebrada,2,1
+95,set,24/09/2024,A. Nova petrÃ³polis,784,-29.966462,-50.13215,1,NA,NA,Pedra quebrada,2,1
+9,nov,15/11/2024,R. Julio de Castilhos,1099,-29.966405,-50.117445,1,NA,NA,Pedra quebrada,2,1
+82,fev,26/02/2025,R. CanguÃ§u,1099,-29.964487,-50.127742,2,NA,NA,Bloquete,3,2
+18,jul,26/07/2024,R. Santo Ã‚ngelo,1100,-29.97015437,-50.11992089,2,NA,NA,Bloquete,3,2
+92,out,15/10/2024,R. TupanciretÃ£,2040,-29.956383,-50.125232,1,NA,NA,Pedra quebrada,2,1
+120,nov,17/11/2024,Av. NÃ£o me toque,1106,-29.951682,-50.123683,3,NA,NA,Pedra quebrada,3,2
+88,nov,16/11/2024,R. TupanciretÃ£,1108,-29.964157,-50.128403,2,NA,NA,Bloquete,3,2
+14,nov,15/11/2024,R. Alvorada,1110,-29.970115,-50.119343,2,NA,1,Bloquete,2,1
+55,ago,02/08/2024,R. BagÃ©,1110,-29.962255,-50.122775,2,4,NA,Pedra quebrada,2,1
+140,nov,17/11/2024,R. Rio Pardo,1110,-29.973507,-50.130578,2,NA,2,Asfalto,4,3
+117,dez,20/12/2024,R. Rio pardo,1610,-29.973165,-50.126562,2,NA,NA,Asfalto,4,3
+70,out,15/10/2024,R. MArau com Frederico W.,1524,-29.962218,-50.125207,2,NA,3,Bloquete,4,3
+136,ago,06/08/2024,R. Rio pardo,1111,-29.97359,-50.131053,2,NA,NA,Asfalto,6,4
+91,ago,02/08/2024,Av. NÃ£o me toque,1120,-29.951898,-50.123732,3,NA,NA,Pedra quebrada,2,1
+27,set,24/09/2024,Av. Rio Grande,2182,-29.966055,-50.12075,3,NA,NA,Asfalto,5,4
+84,mar,24/03/2025,R. Cruz alta,1121,-29.965763,-50.129915,2,NA,NA,Bloquete,3,2
+57,mar,24/03/2025,R. Esteio,1122,-29.964035,-50.124243,1,NA,NA,Pedra quebrada,2,1
+127,fev,27/02/2025,Av. TramandaÃ­ com campo bom,1122,-29.972067,-50.13741,2,NA,NA,Asfalto,5,4
+49,mar,24/03/2025,R. bagÃ©,1124,-29.962038,-50.122678,1,NA,1,Pedra quebrada,2,1
+144,out,17/10/2024,R. Novo hamburgo,537,-29.976827,-50.125127,4,NA,NA,Pedra quebrada,2,1
+54,set,24/09/2024,R. Alegrete,1400,-29.965948,-50.12752,2,NA,NA,Bloquete,3,2
+92,nov,16/11/2024,R. R. Cruz alta,1133,-29.965728,-50.129868,1,NA,NA,Bloquete,3,2
+135,ago,06/08/2024,R. Rio pardo,1135,-29.973552,-50.13063,1,NA,NA,Asfalto,6,4
+143,mar,24/03/2025,R. SÃ£o sebastiÃ£o,1135,-29.974165,-50.136543,1,NA,NA,Bloquete,3,2
+45,dez,19/12/2024,R. Esteio,355,-29.969467,-50.126512,3,NA,1,Pedra quebrada,2,1
+60,mar,24/03/2025,R. Marau,1138,-29.965177,-50.126373,3,NA,NA,Bloquete,3,2
+69,nov,16/11/2024,R. MArau,1138,-29.965292,-50.126398,3,NA,NA,Bloquete,3,2
+121,ago,02/08/2024,R. GetÃºlio Vargas,1139,-29.96414,-50.130018,2,NA,NA,Bloquete,3,2
+46,fev,25/02/2025,R. BagÃ©,1142,-29.961988,-50.122638,1,NA,NA,Pedra quebrada,2,1
+19,jul,26/07/2024,R. Santo Ã‚ngelo,1145,-29.96977821,-50.11986184,2,NA,NA,Bloquete,3,2
+114,ago,02/08/2024,R. Cruz alta,1145,-29.965495,-50.12981,2,NA,NA,Bloquete,3,2
+123,ago,02/08/2024,R. Lagoa vermelha,1152,-29.964315,-50.130963,3,NA,NA,Bloquete,3,2
+93,fev,26/02/2025,R. Cruz alta,1157,-29.96534,-50.129698,2,NA,NA,Bloquete,3,2
+79,fev,26/02/2025,R. Alegrete,1158,-29.968743,-50.128718,2,NA,NA,Bloquete,3,2
+61,dez,19/12/2024,R. GetÃºlio Vargas,2209,-29.955328,-50.126445,1,NA,NA,Pedra quebrada,2,1
+36,mar,24/03/2025,R. Uruguaiana (alameda),1160,-29.96356,-50.120517,2,NA,NA,Pedra quebrada,2,1
+94,set,24/09/2024,Av. Garibaldi,1560,-29.965948,-50.118475,2,NA,NA,Asfalto,5,4
+96,dez,19/12/2024,Av. NÃ£o me toque (perto da design),NA,-29.950808,-50.126342,2,NA,1,Pedra quebrada,3,2
+21,jul,26/07/2024,R. SÃ£o Miguel (alameda),1171,-29.96463179,-50.1174239,2,NA,NA,Bloquete,3,2
+43,ago,02/08/2024,R. passo fundo,1175,-29.964617,-50.121847,1,NA,NA,Pedra quebrada,2,1
+97,mar,24/03/2025,R. Lagoa Vermelha,1175,-29.96408,-50.130863,6,NA,NA,Bloquete,3,2
+121,fev,26/02/2025,Av. Santa Rosa,1177,-29.969138,-50.124348,2,NA,NA,Asfalto,5,4
+102,dez,20/12/2024,R. Bento gonÃ§alves,1396,-29.970243,-50.12628,2,NA,NA,Pedra quebrada,2,1
+50,fev,25/02/2025,R. MuÃ§um,1186,-29.963953,-50.12503,3,NA,NA,Bloquete,3,2
+12,mar,24/03/2025,Av. SÃ£o Miguel (alameda frederico),1190,-29.967628,-50.118625,2,NA,NA,Bloquete,3,2
+98,fev,26/02/2025,R. GetÃºlio Vargas,1196,-29.963558,-50.129857,2,NA,NA,Bloquete,3,2
+38,nov,16/11/2024,R. Uruguaiana,1197,-29.962937,-50.12021,1,NA,4,Pedra quebrada,2,1
+106,dez,20/12/2024,R. Novo hamburgo com alegrete,NA,-29.977547,-50.126222,3,NA,NA,Asfalto,4,3
+72,set,24/09/2024,R. Cruz alta,1121,-29.965847,-50.129925,1,NA,NA,Bloquete,3,2
+65,nov,16/11/2024,R. Alegrete,1204,-29.968132,-50.128468,2,NA,1,Asfalto,4,3
+107,ago,02/08/2024,R. Alegrete,1204,-29.968235,-50.128435,2,NA,NA,Asfalto,4,3
+46,dez,19/12/2024,R. Esteio,713,-29.968543,-50.126165,3,NA,NA,Pedra quebrada,2,1
+42,fev,25/02/2025,R. IraÃ­,1216,-29.961973,-50.121885,2,NA,2,Pedra quebrada,2,1
+54,mar,24/03/2025,R. MuÃ§um,1217,-29.96384,-50.125043,2,NA,NA,Bloquete,3,2
+53,fev,25/02/2025,R. Esteio,1218,-29.963245,-50.123857,1,NA,NA,Pedra quebrada,2,1
+164,mar,24/03/2025,R. Rio pardo,1222,-29.973378,-50.12957,1,NA,NA,Asfalto,4,3
+13,mar,24/03/2025,Av. SÃ£o Miguel (alameda),1223,-29.964397,-50.117318,3,NA,NA,Bloquete,3,2
+118,out,16/10/2024,Av. carazinho com Cru alta,2280,-29.954427,-50.125108,1,4,NA,Pedra quebrada,3,2
+129,fev,27/02/2025,R. Davi Canabarro,1243,-29.952232,-50.117407,3,NA,NA,Pedra quebrada,2,1
+56,dez,19/12/2024,R TupanciretÃ£,1775,-29.958658,-50.126133,2,NA,NA,Bloquete,3,2
+117,fev,26/02/2025,Av. Garibaldi,1256,-29.965237,-50.121927,1,NA,NA,Asfalto,5,4
+135,out,17/10/2024,R. Santana,1520,-29.972762,-50.124897,2,NA,NA,Pedra quebrada,2,1
+39,set,24/09/2024,R. Passo Fundo,1039,-29.965678,-50.122305,3,NA,NA,Pedra quebrada,2,1
+145,out,17/10/2024,R. Novo hamburgo,681,-29.976038,-50.124817,4,NA,2,Pedra quebrada,2,1
+88,fev,26/02/2025,R. TupanciretÃ£,1281,-29.962767,-50.127858,1,NA,NA,Bloquete,3,2
+15,set,24/09/2024,R. SÃ£o miguel,1073,-29.965442,-50.117855,2,NA,NA,Bloquete,3,2
+147,ago,06/08/2024,R. Santana,1290,-29.972227,-50.127063,2,NA,NA,Pedra quebrada,2,1
+122,ago,02/08/2024,R. GetÃºlio Vargas,1292,-29.962687,-50.12942,2,NA,NA,Bloquete,3,2
+38,ago,02/08/2024,R. uruguaiana,1293,-29.965193,-50.121263,3,NA,NA,Pedra quebrada,2,1
+7,mar,24/03/2025,R. Julio de Castilhos c/ alameda,1294,-29.964697,-50.11664,3,NA,NA,Pedra quebrada,2,1
+70,mar,24/03/2025,R. CanguÃ§u,1294,-29.962905,-50.127068,2,NA,NA,Bloquete,3,2
+81,nov,16/11/2024,R. CanguÃ§u,1294,-29.962807,-50.126958,3,4,1,Bloquete,3,2
+63,out,15/10/2024,R. BagÃ©,454,-29.968393,-50.12466,2,NA,1,Pedra quebrada,2,1
+4,set,23/09/2024,Av. Beira Mar (Alameda),NA,-29.96535,-50.114907,3,NA,NA,Asfalto,5,4
+78,mar,24/03/2025,R. TupanciretÃ£,1304,-29.962748,-50.127887,2,NA,NA,Bloquete,3,2
+102,ago,02/08/2024,R. Marau,1304,-29.964087,-50.12591,2,NA,NA,Pedra quebrada,2,1
+100,mar,24/03/2025,R. Lagoa Vermelha,1316,-29.956865,-50.127885,4,NA,NA,Bloquete,3,2
+108,ago,02/08/2024,R. CanguÃ§u,1323,-29.962485,-50.126867,2,NA,NA,Bloquete,3,2
+113,ago,02/08/2024,R. Cruz Alta,1324,-29.963767,-50.129118,1,NA,NA,Bloquete,3,2
+50,out,14/10/2024,R. Passo fundo,166,-29.973277,-50.124407,3,NA,NA,Pedra quebrada,2,1
+131,ago,02/08/2024,Av. Nova petrÃ³polis,1324,-29.966752,-50.1269,3,NA,NA,Pedra quebrada,2,1
+9,jul,26/07/2024,R. Rolante,1325,-29.96492373,-50.11583831,2,NA,NA,Bloquete,3,2
+91,mar,24/03/2025,R. GetÃºlio Vargas,1326,-29.962392,-50.129355,3,NA,NA,Bloquete,3,2
+66,out,15/10/2024,R. Esteio com garibaldi,NA,-29.964348,-50.124388,1,NA,NA,Pedra quebrada,2,1
+117,mar,24/03/2025,Av. Garibaldi com Uruguaiana,1326,-29.9653,-50.121058,3,NA,NA,Asfalto,5,4
+5,out,14/10/2024,Av. Rio Grande,892,-29.97749,-50.12437,2,NA,NA,Asfalto,6,4
+112,nov,17/11/2024,R. Sobradinho,1336,-29.965643,-50.1323,2,NA,NA,Asfalto,4,3
+63,dez,19/12/2024,R. Lagoa Vermelha,2393,-29.95227,-50.126103,2,NA,NA,Pedra quebrada,2,1
+70,nov,16/11/2024,R. MArau,1343,-29.9635,-50.12565,2,NA,NA,Bloquete,3,2
+50,ago,02/08/2024,R. Davi canabarro,1344,-29.951463,-50.117123,3,NA,NA,Pedra quebrada,2,1
+64,out,15/10/2024,R. BagÃ©,709,-29.966065,-50.124113,1,NA,NA,Pedra quebrada,2,1
+57,set,24/09/2024,R. Esteio,1040,-29.964825,-50.124608,1,NA,NA,Pedra quebrada,2,1
+59,nov,16/11/2024,R. BagÃ©,1360,-29.959835,-50.12181,2,NA,NA,Pedra quebrada,2,1
+48,mar,24/03/2025,R. bagÃ©,1361,-29.959602,-50.121682,3,NA,NA,Pedra quebrada,2,1
+134,ago,06/08/2024,R. Rio pardo,1362,-29.973162,-50.1282,4,NA,NA,Asfalto,6,4
+69,fev,26/02/2025,R. Marau,1372,-29.963347,-50.125613,1,NA,1,Bloquete,3,2
+167,mar,24/03/2025,Davi Canabarro,1377,-29.951733,-50.117205,2,NA,NA,Pedra quebrada,2,1
+44,set,24/09/2024,R. IraÃ­,927,-29.964413,-50.122775,1,NA,NA,Pedra quebrada,2,1
+50,mar,24/03/2025,R. Esteio,1380,-29.962118,-50.123447,2,NA,NA,Pedra quebrada,2,1
+98,mar,24/03/2025,R. Lagoa Vermelha,1385,-29.962067,-50.130007,1,NA,NA,Bloquete,3,2
+122,out,16/10/2024,Av. SÃ£o LuÃ­s,945,-29.960203,-50.123883,2,3,NA,Asfalto,5,4
+45,fev,25/02/2025,R. BagÃ©,1390,-29.959545,-50.12168,2,NA,NA,Pedra quebrada,2,1
+54,dez,19/12/2024,R canguÃ§u,1708,-29.960027,-50.125855,2,NA,NA,Bloquete,3,2
+71,nov,16/11/2024,R. MArau,1397,-29.963272,-50.125547,2,NA,NA,Bloquete,3,2
+60,out,15/10/2024,R. IraÃ­,552,-29.967937,-50.123773,2,NA,NA,Pedra quebrada,2,1
+113,set,25/09/2024,Av. TramandaÃ­,2076,-29.964293,-50.136395,2,NA,NA,Asfalto,5,4
+134,out,17/10/2024,R. Bento GonÃ§alves,1655,-29.971105,-50.12369,1,NA,NA,Pedra quebrada,2,1
+56,set,24/09/2024,R. esteio,1125,-29.963877,-50.124157,2,NA,NA,Pedra quebrada,2,1
+13,fev,25/02/2025,R. SÃ£o Miguel,1408,-29.962718,-50.116342,2,NA,NA,Pedra quebrada,2,1
+37,mar,24/03/2025,R. Uruguaiana,1411,-29.961353,-50.119317,1,NA,NA,Pedra quebrada,2,1
+41,mar,24/03/2025,R. Passo fundo,1419,-29.962413,-50.12081,2,NA,NA,Pedra quebrada,2,1
+22,jul,26/07/2024,R. SÃ£o Miguel,1420,-29.96246928,-50.11626187,3,NA,NA,Bloquete,3,2
+16,set,24/09/2024,R. SÃ£o miguel,1269,-29.9638,-50.116975,4,4,NA,Bloquete,3,2
+87,nov,16/11/2024,R. TupanciretÃ£,1423,-29.961757,-50.12744,4,NA,NA,Bloquete,3,2
+76,out,15/10/2024,R. Marau,1832,-29.958573,-50.123632,3,NA,NA,Bloquete,3,2
+47,fev,25/02/2025,R. Esteio,1428,-29.962432,-50.12355,2,NA,NA,Pedra quebrada,2,1
+104,nov,17/11/2024,R. GetÃºlio Vargas,1429,-29.961305,-50.128868,1,NA,NA,Bloquete,3,2
+44,ago,02/08/2024,R. passo fundo,1435,-29.962365,-50.12075,2,NA,NA,Pedra quebrada,2,1
+6,out,14/10/2024,Av. Rio Grande (petrobrÃ¡s),986,-29.976563,-50.123613,2,NA,NA,Asfalto,6,4
+65,out,15/10/2024,R. BagÃ©,951,-29.96359,-50.123285,1,NA,NA,Pedra quebrada,2,1
+74,out,15/10/2024,R. Alregrete,2800,-29.955408,-50.123197,1,NA,NA,Bloquete,3,2
+107,dez,20/12/2024,R. Santo antÃ´nio,571,-29.974313,-50.125755,2,NA,2,Pedra quebrada,2,1
+14,mar,24/03/2025,Av. SÃ£o Miguel,1450,-29.962347,-50.116227,2,NA,NA,Pedra quebrada,2,1
+60,nov,16/11/2024,R. Esteio,1451,-29.961112,-50.122987,2,NA,3,Pedra quebrada,2,1
+93,nov,16/11/2024,R. R. Cruz alta,1455,-29.962103,-50.128335,2,NA,NA,Bloquete,3,2
+49,out,14/10/2024,R. Passo fundo,474,-29.970943,-50.123142,2,NA,3,Pedra quebrada,2,1
+47,dez,19/12/2024,R muÃ§um,1018,-29.965177,-50.125533,1,NA,NA,Bloquete,3,2
+61,ago,02/08/2024,R. BagÃ©,1460,-29.958933,-50.121418,2,NA,NA,Pedra quebrada,2,1
+113,nov,17/11/2024,R. Sobradinho,1464,-29.964597,-50.131867,3,NA,4,Asfalto,4,3
+19,nov,15/11/2024,Av. SÃ£o Miguel,1473,-29.962288,-50.11615,3,NA,NA,Pedra quebrada,2,1
+93,out,15/10/2024,R. TupanciretÃ£,2269,-29.950743,-50.123085,2,NA,NA,Pedra quebrada,2,1
+64,set,24/09/2024,R. CanguÃ§u,1289,-29.962802,-50.127038,3,NA,3,Bloquete,3,2
+78,out,15/10/2024,R. Esteio,1427,-29.961263,-50.123062,1,NA,NA,Pedra quebrada,2,1
+61,nov,16/11/2024,R. MuÃ§um,1491,-29.961288,-50.123927,2,NA,1,Bloquete,3,2
+128,nov,17/11/2024,R. Bento gonÃ§alves,1494,-29.970485,-50.12549,2,NA,1,Pedra quebrada,2,1
+145,ago,06/08/2024,R. Bento GonÃ§alves,1494,-29.970447,-50.125657,2,NA,NA,Pedra quebrada,2,1
+135,mar,24/03/2025,R. Bento GonÃ§alves,1495,-29.970487,-50.125447,3,NA,NA,Pedra quebrada,2,1
+39,out,14/10/2024,Av. Rio grande com beira mar,NA,-29.975447,-50.123062,1,NA,NA,Asfalto,6,4
+102,mar,24/03/2025,R. Sobradinho,1500,-29.964173,-50.131762,1,NA,NA,Asfalto,4,3
+88,ago,02/08/2024,R. Herval,1502,-29.961843,-50.131622,1,NA,NA,Asfalto,4,3
+146,ago,06/08/2024,R. Santana,1502,-29.972737,-50.12502,2,NA,NA,Pedra quebrada,2,1
+115,mar,24/03/2025,Av. SÃ£o LuÃ­s,1510,-29.961963,-50.119107,1,NA,NA,Asfalto,5,4
+51,out,14/10/2024,R. Uruguaiana,104,-29.970112,-50.12303,3,NA,NA,Pedra quebrada,2,1
+48,out,14/10/2024,R. Passo fundo,800,-29.968048,-50.122972,2,NA,NA,Pedra quebrada,2,1
+80,set,24/09/2024,R. Lagoa vermelha,1353,-29.962517,-50.130197,2,NA,NA,Bloquete,3,2
+75,out,15/10/2024,R. Marau,208,-29.956617,-50.122875,2,NA,3,Pedra quebrada,2,1
+101,dez,20/12/2024,Av. Nova petrÃ³polis com Esteio,NA,-29.966833,-50.125493,2,NA,NA,Pedra quebrada,2,1
+80,ago,02/08/2024,R. Frederico Wesphalen,1529,-29.96073,-50.129438,2,NA,NA,Bloquete,4,3
+57,dez,19/12/2024,R TupanciretÃ£,2027,-29.956778,-50.125358,1,NA,NA,Pedra quebrada,2,1
+71,mar,24/03/2025,R. CanguÃ§u,1541,-29.961385,-50.126468,3,NA,NA,Bloquete,3,2
+139,nov,17/11/2024,R. Rio Pardo,1548,-29.973085,-50.127175,3,NA,NA,Asfalto,4,3
+52,out,14/10/2024,R. Uruguaiana com bento gonÃ§alves,NA,-29.971577,-50.122447,2,NA,NA,Pedra quebrada,2,1
+19,fev,25/02/2025,R. Santo Ã‚ngelo,1556,-29.967173,-50.119378,3,NA,NA,Bloquete,3,2
+106,fev,26/02/2030,R. Lagoa Vermelha,1556,-29.959952,-50.129178,2,NA,NA,Pedra quebrada,2,1
+90,mar,24/03/2025,R. GetÃºlio Vargas,1560,-29.960662,-50.128643,6,NA,NA,Bloquete,3,2
+38,set,24/09/2024,R. Passo Fundo,NA,-29.96241,-50.120845,3,NA,NA,Pedra quebrada,2,1
+75,ago,02/08/2024,R. TupanciretÃ£,1561,-29.96038,-50.126845,3,NA,NA,Bloquete,3,2
+86,nov,16/11/2024,R. TupanciretÃ£,1563,-29.960368,-50.126842,3,NA,NA,Bloquete,3,2
+48,set,24/09/2024,R. BagÃ©,1098,-29.96235,-50.122825,2,4,NA,Pedra quebrada,2,1
+133,ago,06/08/2024,R. Rio pardo,1573,-29.97311,-50.127062,1,NA,NA,Asfalto,6,4
+47,out,14/10/2024,R. Passo fundo,997,-29.966165,-50.122438,1,NA,NA,Pedra quebrada,2,1
+17,set,24/09/2024,R. SÃ£o miguel,1474,-29.962242,-50.116187,2,NA,2,Pedra quebrada,2,1
+99,mar,24/03/2025,R. Lagoa Vermelha,1577,-29.960142,-50.129233,1,NA,NA,Pedra quebrada,2,1
+7,set,24/09/2024,R. Julio de castilhos,1649,-29.96213,-50.115478,2,NA,NA,Pedra quebrada,2,1
+62,nov,16/11/2024,R. Marau,1580,-29.961872,-50.124953,1,NA,1,Bloquete,3,2
+69,ago,02/08/2024,R. Marau,1580,-29.961887,-50.125013,4,NA,NA,Bloquete,3,2
+20,fev,25/02/2025,R. Santo Ã‚ngelo,1585,-29.96673,-50.120077,2,NA,NA,Bloquete,3,2
+39,nov,16/11/2024,R. Uruguaiana,1588,-29.960863,-50.119142,2,NA,NA,Pedra quebrada,2,1
+12,jul,26/07/2024,R. Julio de Castilhos,1589,-29.9630779,-50.11584954,1,NA,NA,Pedra quebrada,2,1
+62,dez,19/12/2024,R. GetÃºlio Vargas,2450,-29.952482,-50.125323,2,NA,NA,Pedra quebrada,2,1
+35,dez,17/12/2024,R. Passo fundo,31,-29.974135,-50.12527,1,NA,NA,Pedra quebrada,2,1
+82,nov,16/11/2024,R. CanguÃ§u,1599,-29.960892,-50.126155,2,NA,NA,Bloquete,3,2
+105,nov,17/11/2024,R. GetÃºlio Vargas,1605,-29.960465,-50.12853,2,NA,NA,Bloquete,3,2
+85,mar,24/03/2025,R. Cruz alta,1609,-29.960962,-50.127918,5,NA,NA,Bloquete,3,2
+129,nov,17/11/2024,R. Bento gonÃ§alves,1609,-29.97089,-50.124305,2,NA,NA,Pedra quebrada,2,1
+35,set,24/09/2024,R. Uruguaiana,1301,-29.962117,-50.119732,2,2,2,Pedra quebrada,2,1
+23,jul,26/07/2024,R. SÃ£o Miguel,1610,-29.96096018,-50.11570081,2,NA,NA,Bloquete,3,2
+51,dez,19/12/2024,R. alegrete,2195,-29.96059,-50.12525,1,NA,NA,Bloquete,3,2
+77,mar,24/03/2025,R. TupanciretÃ£,1611,-29.960347,-50.126883,1,NA,NA,Bloquete,3,2
+37,ago,02/08/2024,R. uruguaiana,1612,-29.960435,-50.118927,1,NA,NA,Pedra quebrada,2,1
+59,out,15/10/2024,R. IraÃ­,1040,-29.963278,-50.122408,2,NA,NA,Pedra quebrada,2,1
+32,nov,15/11/2024,Av. Rio Grande,1620,-29.97125,-50.121487,2,NA,NA,Asfalto,6,4
+41,dez,19/12/2024,R. BagÃ©,103,-29.971705,-50.125142,1,NA,2,Pedra quebrada,2,1
+77,out,15/10/2024,R. MuÃ§um,2098,-29.957253,-50.122268,2,NA,NA,Bloquete,3,2
+53,dez,19/12/2024,R canguÃ§u,1889,-29.958257,-50.12514,1,NA,NA,Bloquete,3,2
+94,nov,16/11/2024,R. R. Cruz alta,1627,-29.960923,-50.127845,1,NA,NA,Bloquete,3,2
+53,out,15/10/2024,Av. ViamÃ£o com tupanciretÃ£,NA,-29.94907,-50.122262,1,NA,NA,Pedra quebrada,3,2
+25,nov,15/11/2024,R. SÃ£o Borja,1631,-29.96616,-50.119882,1,NA,NA,Bloquete,3,2
+114,set,25/09/2024,Av. TramandaÃ­,2388,-29.962103,-50.135562,2,NA,4,Asfalto,5,4
+94,fev,26/02/2025,R. Cruz alta,1636,-29.960297,-50.127633,9,NA,NA,Bloquete,3,2
+48,ago,02/08/2024,R. SÃ£o borja,1637,-29.96632,-50.119938,1,NA,NA,Bloquete,3,2
+50,dez,19/12/2024,r Marau com frederico,NA,-29.96212,-50.125097,2,NA,NA,Bloquete,3,2
+24,nov,15/11/2024,R. Santo Ã‚ngelo,1640,-29.966402,-50.119165,1,NA,1,Pedra quebrada,2,1
+58,dez,19/12/2024,R. Cruz alta,2342,-29.953697,-50.124993,2,NA,2,Pedra quebrada,2,1
+133,mar,24/03/2025,R. Bento GonÃ§alves,1642,-29.971033,-50.123797,2,NA,NA,Pedra quebrada,2,1
+87,fev,26/02/2025,R. TupanciretÃ£,1647,-29.959735,-50.126612,1,NA,NA,Bloquete,3,2
+11,jul,26/07/2024,R. Julio de Castilhos,1648,-29.96236851,-50.11554301,2,NA,NA,Pedra quebrada,2,1
+97,ago,02/08/2024,Av. SÃ£o luÃ­s,1648,-29.96012,-50.124185,2,NA,NA,Asfalto,5,4
+23,set,24/09/2024,R. SÃ£o borja,2280,-29.961985,-50.117792,2,NA,NA,Bloquete,3,2
+42,dez,19/12/2024,R. BagÃ©,513,-29.967978,-50.124572,3,NA,NA,Pedra quebrada,2,1
+19,mar,24/03/2025,R. SÃ£o Borja,1649,-29.966148,-50.11989,4,NA,NA,Bloquete,3,2
+45,set,24/09/2024,R. IraÃ­,1204,-29.961967,-50.121947,2,NA,NA,Pedra quebrada,2,1
+46,out,14/10/2024,R. Passo fundo,1071,-29.965513,-50.122238,2,NA,NA,Pedra quebrada,2,1
+49,set,24/09/2024,R. Esteio,1380,-29.961893,-50.123362,1,NA,NA,Pedra quebrada,2,1
+41,out,14/10/2024,R. Uruguaiana,525,-29.968675,-50.122192,2,NA,NA,Pedra quebrada,2,1
+38,out,14/10/2024,Av. Rio grande,1388,-29.97335,-50.122132,2,4,NA,Asfalto,6,4
+78,fev,26/02/2025,R. Alegrete,1664,-29.964948,-50.127117,2,NA,NA,Bloquete,3,2
+34,fev,25/02/2025,R. Passo fundo,1665,-29.960592,-50.119798,3,NA,NA,Pedra quebrada,2,1
+163,mar,24/03/2025,R. Rio pardo,1665,-29.973248,-50.12615,1,NA,NA,Asfalto,4,3
+6,mar,24/03/2025,R. Julio de Castilhos,1666,-29.962012,-50.115405,1,NA,NA,Pedra quebrada,2,1
+65,mar,24/03/2025,R. Alegrete,1672,-29.964843,-50.127142,2,NA,NA,Bloquete,3,2
+8,nov,15/11/2024,R. Julio de Castilhos,1680,-29.961692,-50.115285,2,NA,NA,Pedra quebrada,2,1
+117,out,16/10/2024,Av. Carazinho com muÃ§um,NA,-29.955442,-50.121882,2,NA,NA,Chao batido,2,1
+30,fev,25/02/2025,R uruguaiana,1695,-29.959442,-50.118483,3,NA,NA,Pedra quebrada,2,1
+79,out,15/10/2024,R. BagÃ©,1435,-29.959838,-50.121782,2,NA,2,Pedra quebrada,2,1
+42,out,14/10/2024,R. Uruguaiana,620,-29.966453,-50.121693,2,NA,NA,Pedra quebrada,2,1
+107,nov,17/11/2024,R. Lagoa Vermelha,1703,-29.959058,-50.128758,1,NA,1,Pedra quebrada,2,1
+43,dez,19/12/2024,R. Esteio (perto da costa e silva),1184,-29.964333,-50.124355,2,NA,1,Pedra quebrada,2,1
+124,nov,17/11/2024,Av. SÃ£o LuÃ­s,1715,-29.962683,-50.117478,1,NA,NA,Asfalto,5,4
+57,out,15/10/2024,R. Davi Canabarro,154,-29.962595,-50.121433,1,NA,NA,Pedra quebrada,2,1
+83,nov,16/11/2024,R. CanguÃ§u,1720,-29.959975,-50.125788,2,NA,1,Bloquete,3,2
+83,fev,26/02/2025,R. CanguÃ§u,1720,-29.959903,-50.125798,1,NA,NA,Bloquete,3,2
+138,nov,17/11/2024,R. Rio Pardo,1727,-29.973382,-50.125643,2,NA,NA,Asfalto,4,3
+31,mar,24/03/2025,R. Santana,1729,-29.973882,-50.123052,1,NA,NA,Pedra quebrada,2,1
+68,set,24/09/2024,R. TupanciretÃ£,1423,-29.961855,-50.127503,3,NA,NA,Bloquete,3,2
+28,mar,24/03/2025,Av. Rio Grande,1738,-29.970267,-50.121435,1,NA,NA,Asfalto,5,4
+37,set,24/09/2024,R. Passo Fundo,NA,-29.961853,-50.120488,6,NA,NA,Pedra quebrada,2,1
+132,mar,24/03/2025,R. Bento GonÃ§alves,1743,-29.971437,-50.122668,2,NA,NA,Pedra quebrada,2,1
+25,fev,25/02/2025,Av. Rio grande,1754,-29.97006,-50.121432,1,NA,NA,Asfalto,5,4
+74,ago,02/08/2024,R. CanguÃ§u,1757,-29.95959,-50.12571,1,NA,NA,Bloquete,3,2
+131,nov,17/11/2024,R. Santana,1759,-29.973918,-50.123042,1,NA,NA,Pedra quebrada,2,1
+40,mar,24/03/2025,R. Passo fundo,1760,-29.959633,-50.119467,1,NA,NA,Pedra quebrada,2,1
+85,ago,02/08/2024,R. Lagoa vermelha,1762,-29.958645,-50.128633,2,NA,NA,Pedra quebrada,2,1
+31,nov,15/11/2024,Av. Rio Grande,1765,-29.9698,-50.12139,2,NA,2,Asfalto,6,4
+63,nov,16/11/2024,R. Marau,1765,-29.959937,-50.124148,1,NA,NA,Bloquete,3,2
+76,ago,02/08/2024,R. TupanciretÃ£,1765,-29.958727,-50.126143,2,NA,NA,Bloquete,3,2
+65,ago,02/08/2024,R. MuÃ§um,1769,-29.9605,-50.123588,2,NA,NA,Bloquete,3,2
+70,fev,26/02/2025,R. Marau,1771,-29.959675,-50.12405,1,NA,NA,Bloquete,3,2
+43,nov,16/11/2024,R. Passo Fundo,1775,-29.964713,-50.121905,1,NA,NA,Pedra quebrada,2,1
+3,dez,17/12/2024,Av. Rio Grande (imobiliÃ¡ria costa godoy),892,-29.977458,-50.124325,1,NA,2,Asfalto,6,4
+108,dez,20/12/2024,Av. Porto alegre,1158,-29.975098,-50.124233,3,NA,NA,Asfalto,5,4
+26,nov,15/11/2024,R. SÃ£o Borja,1788,-29.965007,-50.119368,2,NA,NA,Bloquete,3,2
+61,mar,24/03/2025,R. Marau,1789,-29.959473,-50.124023,3,NA,NA,Bloquete,3,2
+76,mar,24/03/2025,R. TupanciretÃ£,1794,-29.958617,-50.126168,2,NA,NA,Bloquete,3,2
+58,out,15/10/2024,R. IraÃ­,1346,-29.960657,-50.121408,1,NA,NA,Pedra quebrada,2,1
+52,dez,19/12/2024,R canguÃ§u,2204,-29.95565,-50.124098,1,NA,NA,Pedra quebrada,2,1
+130,mar,24/03/2025,Av. Santa rosa,1810,-29.969342,-50.119653,,NA,NA,Asfalto,5,4
+18,mar,24/03/2025,R. Santo Ã¢ngelo (Alameda),1812,-29.964077,-50.118158,2,NA,NA,Pedra quebrada,2,1
+38,mar,24/03/2025,R. Uruguaiana,1815,-29.958217,-50.118062,2,NA,NA,Pedra quebrada,2,1
+77,fev,26/02/2025,R. Alegrete,1818,-29.963583,-50.12654,1,NA,NA,Bloquete,3,2
+14,fev,25/02/2025,R. SÃ£o miguel,1820,-29.959017,-50.11497,2,NA,NA,Pedra quebrada,2,1
+107,fev,26/02/2031,R. Lagoa Vermelha,1820,-29.957968,-50.128328,4,NA,NA,Pedra quebrada,2,1
+84,nov,16/11/2024,R. CanguÃ§u,1823,-29.958988,-50.125382,2,NA,NA,Bloquete,3,2
+68,ago,02/08/2024,R. Marau,1832,-29.959193,-50.12388,2,NA,NA,Bloquete,3,2
+37,out,14/10/2024,Av. Rio grande,1950,-29.968328,-50.121287,3,NA,NA,Asfalto,6,4
+106,nov,17/11/2024,R. Lagoa Vermelha,1832,-29.957913,-50.128332,2,NA,2,Pedra quebrada,2,1
+86,mar,24/03/2025,R. Cruz alta,1837,-29.958638,-50.126943,3,NA,NA,Bloquete,3,2
+21,fev,25/02/2025,R. SÃ£o borja,1846,-29.96446,-50.119138,2,NA,NA,Bloquete,3,2
+45,out,14/10/2024,R. Passo fundo,1435,-29.962193,-50.120955,2,2,NA,Pedra quebrada,2,1
+40,dez,19/12/2024,R. IraÃ­,160,-29.971083,-50.124002,2,NA,NA,Pedra quebrada,2,1
+50,set,24/09/2024,R. MArau,1577,-29.961317,-50.124768,2,NA,4,Bloquete,3,2
+42,nov,16/11/2024,R. Passo Fundo (caixa de Ã¡gua),1850,-29.95919,-50.119235,1,NA,NA,Pedra quebrada,2,1
+73,ago,02/08/2024,R. CanguÃ§u,1852,-29.95862,-50.125292,2,NA,NA,Bloquete,3,2
+127,ago,02/08/2024,R. Santa rosa,1870,-29.96933,-50.11897,1,NA,NA,Asfalto,5,4
+65,set,24/09/2024,R. CanguÃ§u,1565,-29.961038,-50.126282,2,NA,NA,Bloquete,3,2
+103,dez,20/12/2024,R. Bento gonÃ§alves com passo fundo,NA,-29.971025,-50.123963,2,NA,NA,Pedra quebrada,2,1
+72,mar,24/03/2025,R. CanguÃ§u,1877,-29.958678,-50.125337,2,NA,NA,Bloquete,3,2
+78,ago,02/08/2024,R. Cruz Alta,1878,-29.958148,-50.126767,3,NA,NA,Bloquete,3,2
+95,nov,16/11/2024,R. R. Cruz alta,1878,-29.958125,-50.126747,2,NA,NA,Bloquete,3,2
+23,nov,15/11/2024,R. Santo Ã‚ngelo,1886,-29.96404,-50.118117,1,NA,NA,Pedra quebrada,2,1
+97,fev,26/02/2025,R. GetÃºlio Vargas,1886,-29.958323,-50.127713,4,NA,1,Bloquete,3,2
+34,dez,17/12/2024,R. Passo fundo,269,-29.972522,-50.12364,2,NA,3,Pedra quebrada,2,1
+40,out,14/10/2024,R. SÃ£o borja,893,-29.971383,-50.120828,2,NA,NA,Bloquete,3,2
+33,dez,17/12/2024,R. Passo fundo,339,-29.971953,-50.123472,2,NA,NA,Pedra quebrada,2,1
+53,mar,24/03/2025,R. MuÃ§um,1900,-29.959032,-50.123082,3,NA,NA,Bloquete,3,2
+66,ago,02/08/2024,R. muÃ§um,1901,-29.95905,-50.123,3,NA,NA,Bloquete,3,2
+18,set,24/09/2024,R. SÃ£o miguel,1610,-29.960898,-50.115697,1,NA,NA,Pedra quebrada,2,1
+84,ago,02/08/2024,R. Lagoa vermelha,1916,-29.9571,-50.127997,2,NA,NA,Pedra quebrada,2,1
+36,out,14/10/2024,Av. Rio grande atrÃ¡s da sindapa,2206,-29.966002,-50.12072,3,NA,NA,Asfalto,6,4
+48,dez,19/12/2024,R muÃ§um,1638,-29.959885,-50.123322,2,NA,1,Bloquete,3,2
+20,nov,15/11/2024,Av. SÃ£o Miguel,1946,-29.958305,-50.114652,2,NA,3,Bloquete,3,2
+32,ago,02/08/2024,R. Rio grande,1950,-29.968265,-50.121202,2,NA,NA,Asfalto,6,4
+56,out,15/10/2024,R. Davi Canabarro,316,-29.960673,-50.120695,2,NA,NA,Pedra quebrada,2,1
+75,mar,24/03/2025,R. TupanciretÃ£,1953,-29.954783,-50.124667,1,NA,NA,Pedra quebrada,2,1
+95,fev,26/02/2025,R. Cruz alta,1987,-29.95741,-50.126417,3,NA,NA,Bloquete,3,2
+54,out,15/10/2024,Av. ViamÃ£o,702,-29.949685,-50.120632,2,NA,NA,Pedra quebrada,3,2
+96,nov,16/11/2024,R. R. Cruz alta,1997,-29.956638,-50.126088,1,NA,NA,Pedra quebrada,2,1
+32,dez,17/12/2024,R. Passo fundo,520,-29.969787,-50.123133,3,NA,1,Pedra quebrada,2,1
+49,dez,19/12/2024,r Marau,1998,-29.957262,-50.12313,3,NA,3,Bloquete,3,2
+18,fev,25/02/2025,R. Santo Ã‚ngelo,2005,-29.963042,-50.11756,6,NA,NA,Pedra quebrada,2,1
+27,mar,24/03/2025,Av. Rio Grande,2006,-29.96793,-50.121192,2,NA,NA,Asfalto,5,4
+21,set,24/09/2024,R. Santo Ã‚ngelo,2249,-29.960877,-50.116483,2,NA,3,Pedra quebrada,2,1
+10,out,14/10/2024,R. Rolante,124,-29.975027,-50.120267,1,NA,NA,Bloquete,3,2
+53,set,24/09/2024,R. Alegrete,2220,-29.960327,-50.125197,2,NA,4,Bloquete,3,2
+85,nov,16/11/2024,R. TupanciretÃ£,2012,-29.956878,-50.125403,1,NA,NA,Pedra quebrada,2,1
+86,ago,02/08/2024,R. Sobradinho,2018,-29.958455,-50.129317,1,NA,NA,Asfalto,4,3
+114,nov,17/11/2024,R. Sobradinho,2018,-29.958333,-50.129277,1,NA,NA,Asfalto,4,3
+88,set,24/09/2024,Av. SÃ£o LuÃ­s,945,-29.960252,-50.124162,2,NA,NA,Asfalto,5,4
+123,nov,17/11/2024,Av. SÃ£o LuÃ­s,2026,-29.958612,-50.129178,2,NA,NA,Asfalto,5,4
+24,dez,17/12/2024,R. Uruguaiana,280,-29.971358,-50.122385,3,NA,3,Pedra quebrada,2,1
+86,fev,26/02/2025,R. TupanciretÃ£,2028,-29.956255,-50.125202,2,NA,NA,Pedra quebrada,2,1
+110,mar,24/03/2025,Av. Carazinho com tupanciretÃ£,2036,-29.954547,-50.124717,4,NA,NA,Pedra quebrada,2,1
+31,dez,17/12/2024,R. Passo fundo,986,-29.965993,-50.12237,1,NA,NA,Pedra quebrada,2,1
+131,out,17/10/2024,Av. Santa Rosa,1077,-29.969173,-50.12023,2,NA,NA,Asfalto,5,4
+75,set,24/09/2024,R. GetÃºlio Vargas,1649,-29.960015,-50.128372,2,NA,NA,Bloquete,3,2
+87,mar,24/03/2025,R. Cruz alta,2055,-29.956277,-50.12601,2,NA,NA,Pedra quebrada,2,1
+83,ago,02/08/2024,R. Lagoa vermelha,2061,-29.955787,-50.127478,1,NA,NA,Pedra quebrada,2,1
+73,mar,24/03/2025,R. CanguÃ§u,2071,-29.957292,-50.124798,2,NA,NA,Pedra quebrada,2,1
+21,nov,15/11/2024,Av. SÃ£o Miguel,2075,-29.956127,-50.11385,2,NA,NA,Pedra quebrada,2,1
+51,set,24/09/2024,R. MArau (esquina com sÃ£o luÃ­s),1872,-29.960008,-50.124223,1,2,NA,Bloquete,3,2
+64,nov,16/11/2024,R. Marau,2092,-29.956678,-50.122835,2,NA,NA,Bloquete,3,2
+58,nov,16/11/2024,R. BagÃ©,2098,-29.9578,-50.120992,2,NA,1,Pedra quebrada,2,1
+15,out,14/10/2024,R. Santo Ã‚ngelo,932,-29.97175,-50.120182,2,3,NA,Bloquete,3,2
+10,jul,26/07/2024,R. Julio de Castilhos,2099,-29.95796276,-50.1139703,1,NA,NA,Bloquete,3,2
+76,fev,26/02/2025,R. Alegrete,2100,-29.961145,-50.125482,2,NA,NA,Bloquete,3,2
+81,set,24/09/2024,R. Lagoa vermelha,1656,-29.959538,-50.128942,2,NA,NA,Pedra quebrada,2,1
+62,mar,24/03/2025,R. Marau,2107,-29.956405,-50.122785,3,NA,1,Bloquete,3,2
+71,fev,26/02/2025,R. Marau,2107,-29.956645,-50.122852,4,NA,2,Bloquete,3,2
+24,jul,26/07/2024,R. SÃ£o Miguel,2112,-29.95585803,-50.11377381,2,NA,NA,Bloquete,3,2
+17,mar,24/03/2025,R. Santo Ã‚ngelo,2128,-29.961922,-50.116893,3,NA,2,Pedra quebrada,2,1
+33,ago,02/08/2024,R. Rio grande,2135,-29.966747,-50.120862,2,NA,NA,Asfalto,6,4
+47,set,24/09/2024,R. BagÃ©,1405,-29.959467,-50.121652,1,NA,NA,Pedra quebrada,2,1
+47,mar,24/03/2025,R. bagÃ©,2167,-29.957257,-50.120797,3,NA,NA,Pedra quebrada,2,1
+89,mar,24/03/2025,R. GetÃºlio Vargas,2174,-29.955592,-50.126603,1,NA,NA,Pedra quebrada,2,1
+77,ago,02/08/2024,R. Cruz Alta,2180,-29.955558,-50.125737,2,NA,NA,Pedra quebrada,2,1
+46,set,24/09/2024,R. IraÃ­,1521,-29.959367,-50.120903,3,NA,NA,Pedra quebrada,2,1
+36,set,24/09/2024,R. Passo Fundo,1850,-29.959242,-50.119288,3,NA,NA,Pedra quebrada,2,1
+28,out,14/10/2024,R. SÃ£o Borja,1552,-29.967082,-50.120147,3,NA,NA,Bloquete,3,2
+25,dez,17/12/2024,R. Uruguaiana,475,-29.969618,-50.12226,1,NA,NA,Pedra quebrada,2,1
+126,out,16/10/2024,Av. Garibaldi,1455,-29.965512,-50.120085,2,NA,NA,Asfalto,5,4
+67,ago,02/08/2024,R. MuÃ§um,2203,-29.956273,-50.121892,3,NA,NA,Bloquete,3,2
+98,dez,20/12/2024,Av. SÃ£o LuÃ­s com rio grande,NA,-29.96081,-50.122215,3,NA,NA,Asfalto,5,4
+43,out,14/10/2024,R. Uruguaiana,827,-29.96251,-50.119985,2,NA,4,Pedra quebrada,2,1
+39,dez,19/12/2024,R. IraÃ­,1203,-29.96195,-50.121883,1,NA,NA,Pedra quebrada,2,1
+16,out,14/10/2024,R. Santo Ã‚ngelo com R. Castelo branco,1078,-29.970527,-50.119953,3,3,NA,Asfalto,4,3
+95,ago,02/08/2024,Av. Carazinho,2212,-29.955905,-50.120393,2,NA,NA,Chao batido,1,1
+89,set,24/09/2024,Av. caxias,642,-29.959205,-50.119722,2,NA,NA,Asfalto,5,4
+97,nov,16/11/2024,R. R. Cruz alta,2220,-29.955185,-50.125593,1,NA,2,Pedra quebrada,2,1
+17,out,14/10/2024,R. Santo Ã‚ngelo,1125,-29.970107,-50.119895,1,NA,NA,Bloquete,3,2
+74,mar,24/03/2025,R. TupanciretÃ£,2245,-29.954783,-50.124667,1,NA,NA,Pedra quebrada,2,1
+87,set,24/09/2024,Av. SÃ£o LuÃ­s,583,-29.958958,-50.12817,2,NA,NA,Asfalto,5,4
+16,fev,25/02/2025,R. Santo Ã‚ngelo,2260,-29.960742,-50.116462,2,NA,2,Pedra quebrada,2,1
+82,ago,02/08/2024,R. Lagoa vermelha,2260,-29.9539,-50.126732,2,NA,NA,Pedra quebrada,2,1
+38,dez,19/12/2024,R. BagÃ©,1436,-29.959113,-50.121463,2,NA,1,Pedra quebrada,2,1
+29,jul,26/07/2024,R. Santo Ã‚ngelo,2261,-29.96072647,-50.11647926,1,NA,NA,Pedra quebrada,2,1
+44,out,14/10/2024,R. Passo fundo,1662,-29.960565,-50.119852,1,NA,NA,Pedra quebrada,2,1
+35,out,14/10/2024,Av. Rio grande,2542,-29.962967,-50.119358,1,NA,NA,Asfalto,5,4
+41,nov,16/11/2024,R. Passo Fundo,2275,-29.95484,-50.117612,2,NA,NA,Pedra quebrada,2,1
+83,set,24/09/2024,R. sobradinho,2019,-29.958768,-50.129488,2,NA,1,Asfalto,4,3
+55,out,15/10/2024,R. Davi Canabarro,814,-29.956848,-50.119192,2,NA,3,Pedra quebrada,2,1
+62,ago,02/08/2024,R. BagÃ©,2296,-29.956045,-50.120273,2,NA,NA,Pedra quebrada,2,1
+70,ago,02/08/2024,R. Alegrete,2311,-29.959643,-50.12485,2,NA,NA,Bloquete,3,2
+7,fev,25/02/2025,R. Julio de castilhos,2314,-29.955543,-50.112948,2,NA,NA,Pedra quebrada,2,1
+98,nov,16/11/2024,R. R. Cruz alta,2329,-29.953783,-50.125,2,NA,NA,Pedra quebrada,2,1
+96,fev,26/02/2025,R. GetÃºlio Vargas,2341,-29.95317,-50.125663,5,NA,NA,Pedra quebrada,2,1
+22,dez,17/12/2024,Av. Rio grande,1944,-29.968518,-50.121283,2,NA,NA,Asfalto,6,4
+4,mar,24/03/2025,R. Taquara,2348,-29.955925,-50.111753,,NA,NA,Bloquete,3,2
+30,nov,15/11/2024,Av. Rio Grande,2348,-29.964633,-50.120162,1,NA,NA,Asfalto,6,4
+40,nov,16/11/2024,R. Uruguaiana,2348,-29.953062,-50.116068,2,NA,NA,Pedra quebrada,2,1
+101,mar,24/03/2025,R. Lagoa Vermelha,2363,-29.952845,-50.126297,3,NA,NA,Pedra quebrada,2,1
+88,mar,24/03/2025,R. GetÃºlio Vargas,2367,-29.953147,-50.12567,1,NA,NA,Bloquete,3,2
+75,fev,26/02/2025,R. Alegrete,2368,-29.95915,-50.124812,1,NA,NA,Bloquete,3,2
+150,ago,06/08/2024,Av. TramandaÃ­,2378,-29.962072,-50.135535,1,NA,NA,Asfalto,5,4
+23,dez,17/12/2024,R. SÃ£o borja (na escolinha),NA,-29.972703,-50.121168,4,NA,NA,Asfalto,5,4
+73,set,24/09/2024,R. Cruz alta,1903,-29.958042,-50.126688,2,NA,2,Bloquete,3,2
+19,set,24/09/2024,R. SÃ£o miguel,1088,-29.95777,-50.114492,2,NA,NA,Pedra quebrada,2,1
+108,fev,26/02/2032,R. Lagoa Vermelha,2391,-29.952075,-50.126012,1,NA,NA,Pedra quebrada,2,1
+94,dez,19/12/2024,Av. ViamÃ£o,434,-29.94952,-50.121167,1,NA,NA,Chao batido,2,1
+16,mar,24/03/2025,R. Santo Ã‚ngelo,2394,-29.959683,-50.116067,1,NA,NA,Bloquete,3,2
+28,jul,26/07/2024,R. Santo Ã‚ngelo,2394,-29.95960977,-50.11606119,1,NA,NA,Bloquete,3,2
+81,ago,02/08/2024,R. GetÃºlio Vargas,2396,-29.953042,-50.12557,2,NA,NA,Pedra quebrada,2,1
+25,set,24/09/2024,Av. Rio Grande,3268,-29.957557,-50.116935,2,2,NA,Bloquete,5,4
+48,fev,25/02/2025,R. Esteio,2420,-29.953637,-50.120055,1,NA,NA,Pedra quebrada,2,1
+64,mar,24/03/2025,R. Alegrete,2425,-29.958717,-50.124565,1,NA,NA,Bloquete,3,2
+82,set,24/09/2024,R. sobradinho,2185,-29.957478,-50.128992,1,NA,NA,Asfalto,4,3
+21,dez,17/12/2024,Av. Rio grande,2037,-29.967017,-50.121005,3,NA,NA,Asfalto,6,4
+104,dez,20/12/2024,R. Bento gonÃ§alves,2000,-29.972198,-50.120607,2,NA,NA,Asfalto,4,3
+39,mar,24/03/2025,R. Passo fundo,2462,-29.952937,-50.11688,2,NA,NA,Pedra quebrada,2,1
+33,fev,25/02/2025,R. Passo fundo,2471,-29.952887,-50.116843,2,NA,NA,Pedra quebrada,2,1
+72,fev,26/02/2025,R. Marau,2471,-29.953163,-50.121515,2,NA,NA,Pedra quebrada,2,1
+57,nov,16/11/2024,R. BagÃ©,2493,-29.95463,-50.119775,1,NA,NA,Pedra quebrada,2,1
+87,ago,02/08/2024,R. Sobradinho,2494,-29.952863,-50.127117,1,NA,NA,Asfalto,4,3
+115,nov,17/11/2024,R. Sobradinho,2494,-29.952788,-50.127203,1,NA,1,Asfalto,4,3
+43,fev,25/02/2025,R. IraÃ­,2495,-29.951058,-50.117635,2,NA,NA,Asfalto,4,3
+44,fev,25/02/2025,R. BagÃ©,2515,-29.954553,-50.119688,1,NA,NA,Pedra quebrada,2,1
+84,fev,26/02/2025,R. CanguÃ§u,2515,-29.95337,-50.123212,2,NA,NA,Pedra quebrada,2,1
+63,mar,24/03/2025,R. Marau,2516,-29.952843,-50.121453,2,NA,NA,Pedra quebrada,2,1
+97,dez,19/12/2024,Av. CArazinho com bagÃ©,NA,-29.95588,-50.12046,1,NA,1,Pedra quebrada,3,2
+119,out,16/10/2024,Av. Caxias do sul (RESERVATÃ“RIO CORSAN caixa de Ã¡gua),NA,-29.959567,-50.118983,1,NA,NA,Asfalto,5,4
+47,ago,02/08/2024,R. SÃ£o borja,2558,-29.958833,-50.116535,3,NA,NA,Bloquete,3,2
+24,fev,25/02/2025,Av. Rio grande,2564,-29.962862,-50.11929,3,NA,NA,Asfalto,5,4
+26,mar,24/03/2025,Av. Rio Grande,2615,-29.962755,-50.119225,1,NA,NA,Asfalto,5,4
+46,mar,24/03/2025,R. bagÃ©,2616,-29.953568,-50.119383,4,NA,NA,Pedra quebrada,2,1
+50,nov,16/11/2024,R. IraÃ­,2633,-29.951718,-50.117912,1,NA,NA,Asfalto,4,3
+34,ago,02/08/2024,R. Rio grande,2636,-29.962267,-50.118838,2,NA,NA,Asfalto,5,4
+96,ago,02/08/2024,Av. Carazinho,2647,-29.953803,-50.126848,1,NA,NA,Pedra quebrada,2,1
+15,mar,24/03/2025,R. Santo Ã‚ngelo,2660,-29.956378,-50.114815,1,NA,NA,Bloquete,3,2
+46,ago,02/08/2024,R. SÃ£o borja,2697,-29.957828,-50.116188,2,NA,NA,Bloquete,3,2
+85,fev,26/02/2025,R. TupanciretÃ£,2699,-29.953248,-50.124007,2,NA,NA,Pedra quebrada,2,1
+29,out,14/10/2024,R. SÃ£o Borja alameda (pinheiros),NA,-29.963988,-50.118917,1,NA,NA,Bloquete,3,2
+18,out,14/10/2024,Av. SÃ£o Miguel,671,-29.968797,-50.118875,2,2,NA,Pedra quebrada,2,1
+91,set,24/09/2024,AV. carazinho,350,-29.957105,-50.116263,1,NA,NA,Pedra quebrada,3,2
+21,mar,24/03/2025,R. SÃ£o Borja,2841,-29.956882,-50.115792,1,NA,NA,Bloquete,3,2
+116,out,16/10/2024,Av. Carazinho,860,-29.956305,-50.118785,2,NA,3,Pedra quebrada,3,2
+49,fev,25/02/2025,R. MuÃ§um,2874,-29.954953,-50.121357,1,NA,NA,Pedra quebrada,2,1
+52,mar,24/03/2025,R. Esteio,2892,-29.954752,-50.121325,3,NA,NA,Pedra quebrada,2,1
+74,fev,26/02/2025,R. Alegrete,2937,-29.954563,-50.122912,1,NA,NA,Chao batido,1,1
+9,dez,17/12/2024,R. Santo Ã‚ngelo,834,-29.972563,-50.120423,1,NA,1,Bloquete,3,2
+71,ago,02/08/2024,R. Alegrete,2977,-29.954383,-50.122762,2,NA,NA,Bloquete,3,2
+30,dez,17/12/2024,R. Passo fundo pracinha,NA,-29.961585,-50.120313,5,NA,NA,Pedra quebrada,2,1
+28,nov,15/11/2024,Av. Rio Grande,3008,-29.958758,-50.117388,2,NA,1,Bloquete,5,4
+67,set,24/09/2024,R. TupanciretÃ£,2009,-29.95691,-50.12546,1,NA,NA,Pedra quebrada,2,1
+19,out,14/10/2024,Av. SÃ£o Miguel com Alameda,841,-29.967675,-50.118622,3,1,NA,Pedra quebrada,2,1
+36,dez,19/12/2024,R. Davi Canabarro,498,-29.959465,-50.120117,3,NA,3,Pedra quebrada,2,1
+92,ago,02/08/2024,Av NÃ£o me toque,3106,-29.954535,-50.114838,1,NA,NA,Chao batido,1,1
+24,mar,24/03/2025,Av. Rio Grande,3268,-29.95764,-50.11599,3,NA,NA,Bloquete,5,4
+52,set,24/09/2024,R. Marau,2107,-29.95659,-50.122868,2,NA,NA,Bloquete,3,2
+23,fev,25/02/2025,Av. Rio grande,3291,-29.957253,-50.11683,2,NA,2,Bloquete,5,4
+121,out,16/10/2024,Av. SÃ£o LuÃ­s com rio grande,1517,-29.962088,-50.118613,2,NA,NA,Asfalto,5,4
+35,ago,02/08/2024,R. Rio grande,3352,-29.956913,-50.116653,1,NA,NA,Bloquete,5,4
+27,nov,15/11/2024,Av. Rio Grande,3403,-29.95624,-50.116435,1,NA,NA,Pedra quebrada,4,3
+23,mar,24/03/2025,Av. Rio Grande,3496,-29.954855,-50.115908,2,NA,NA,Bloquete,5,4
+74,set,24/09/2024,R. GetÃºlio Vargas,2053,-29.956533,-50.126945,2,NA,NA,Pedra quebrada,2,1
+14,out,14/10/2024,R. Julio de Castilhos,750,-29.969865,-50.118538,1,NA,NA,Pedra quebrada,2,1
+45,ago,02/08/2024,R. SÃ£o borja,3884,-29.953642,-50.114568,3,NA,NA,Pedra quebrada,2,1
+129,ago,02/08/2024,R. garibaldi,5030,-29.96039,-50.130475,1,NA,NA,Asfalto,5,4
+20,set,24/09/2024,R. SÃ£o miguel,2143,-29.955442,-50.113623,2,NA,NA,Pedra quebrada,2,1
+7,out,14/10/2024,Av. Beira mar,272,-29.973918,-50.118337,3,NA,1,Asfalto,6,4
+1,jul,26/07/2024,Av. Rio Grande (beach burguer),NA,-29.97896974,-50.12758003,2,NA,NA,Asfalto,6,4
+1,fev,25/02/2025,Churrascaria almar Rio Grande,NA,-29.980643,-50.13123,3,NA,NA,Asfalto,6,4
+1,mar,24/03/2025,Av. Rio grande (ink),NA,-29.978328,-50.12557,2,NA,NA,Asfalto,6,4
+6,set,23/09/2024,Av. NÃ£o me toque (las olas),NA,-29.95521,-50.112275,4,NA,NA,Asfalto,5,4
+26,dez,17/12/2024,R. Uruguaiana,1248,-29.962717,-50.120087,2,NA,NA,Pedra quebrada,2,1
+2,jul,26/07/2024,Av. Rio Grande (c/ caxias),NA,-29.97755248,-50.12434397,2,NA,NA,Asfalto,6,4
+3,jul,26/07/2024,Av. Beira Mar,NA,-29.97528905,-50.12079379,2,NA,NA,Asfalto,6,4
+34,out,14/10/2024,Av. Rio grande,2765,-29.961218,-50.118287,1,NA,NA,Asfalto,5,4
+3,fev,25/02/2025,Av. Beira mar (letreiro),NA,-29.97438,-50.118733,3,NA,NA,Asfalto,5,4
+4,jul,26/07/2024,Av. NÃ£o me toque c/ Taquara,NA,-29.95536255,-50.11187592,2,NA,NA,Asfalto,5,4
+90,set,24/09/2024,Av. CArazinho,2391,-29.954138,-50.126138,1,NA,NA,Chao batido,2,1
+4,fev,25/02/2025,Av. NÃ£o me toque,NA,-29.955535,-50.111145,1,NA,NA,Asfalto,6,4
+10,dez,17/12/2024,R. Santo Ã‚ngelo,1138,-29.969973,-50.119895,3,NA,NA,Bloquete,3,2
+5,jul,26/07/2024,Av. Garibalde c/ R. Taquara,NA,-29.96661929,-50.11630252,3,NA,NA,Asfalto,5,4
+5,nov,15/11/2024,Av. NÃ£o me toque (las olas),NA,-29.95534,-50.1121,2,NA,NA,Asfalto,5,4
+5,mar,24/03/2025,R. Rolante esquina com a barra,NA,-29.975103,-50.120333,2,NA,NA,Bloquete,3,2
+66,set,24/09/2024,R. TupanciretÃ£,2399,-29.953542,-50.124147,1,NA,NA,Pedra quebrada,2,1
+6,fev,25/02/2025,R. Rolante (alameda),NA,-29.96512,-50.115975,3,NA,NA,Bloquete,3,2
+7,nov,15/11/2024,R. Rolante (alameda),NA,-29.965022,-50.115907,3,NA,2,Bloquete,3,2
+105,dez,20/12/2024,R. Castelo branco,10,-29.970535,-50.119855,3,NA,NA,Asfalto,4,3
+13,out,14/10/2024,R. Julio de Castilhos c/ alameda,NA,-29.967605,-50.117842,3,NA,2,Pedra quebrada,2,1
+8,mar,24/03/2025,R. Julio de castilhos (alameda do braÃ§o),NA,-29.96776,-50.117863,3,NA,1,Pedra quebrada,2,1
+20,out,14/10/2024,Av. SÃ£o Miguel,1223,-29.964287,-50.117267,3,NA,3,Bloquete,3,2
+10,nov,15/11/2024,R. Julio de Castilhos (alameda braÃ§o),NA,-29.967655,-50.117805,3,4,NA,Pedra quebrada,2,1
+120,out,16/10/2024,Av. SÃ£o LuÃ­s,1700,-29.962688,-50.117205,1,NA,NA,Asfalto,5,4
+15,dez,17/12/2024,R. SÃ£o Borja,1649,-29.966007,-50.1198,2,NA,NA,Bloquete,3,2
+15,fev,25/02/2025,R. SÃ£o miguel AtrÃ¡s Las olas),NA,-29.951838,-50.112242,3,NA,NA,Pedra quebrada,2,1
+29,dez,17/12/2024,R. Passo fundo (caixa de Ã¡gua),1850,-29.959307,-50.119312,3,NA,NA,Pedra quebrada,2,1
+17,jul,26/07/2024,R. Castelo branco c/ R. Santo Ã‚ngelo,NA,-29.97054825,-50.1199821,3,NA,NA,Asfalto,4,3
+17,fev,25/02/2025,R. Santo Ã‚ngelo c/ sÃ£o luÃ­s,NA,-29.962277,-50.117103,1,NA,NA,Pedra quebrada,2,1
+18,nov,15/11/2024,Av. SÃ£o Miguel (alameda),NA,-29.964543,-50.117343,4,NA,3,Bloquete,3,2
+20,mar,24/03/2025,R. SÃ£o Borja (Nova petrÃ³polis),NA,-29.964245,-50.119065,1,NA,NA,Bloquete,3,2
+22,nov,15/11/2024,ViamÃ£o (atrÃ¡s las olas),NA,-29.952783,-50.122568,1,NA,NA,Bloquete,4,1
+22,fev,25/02/2025,R. SÃ£o borja,NA,-29.95238,-50.11405,3,NA,NA,Bloquete,3,2
+22,mar,24/03/2025,Av. ViamÃ£o c/ Rio grande,NA,-29.951915,-50.114655,2,NA,NA,Chao batido,3,2
+19,dez,17/12/2024,Av. Rio grande,2963,-29.962833,-50.119278,2,NA,NA,Asfalto,6,4
+125,out,16/10/2024,Av. Garibaldi,1092,-29.966283,-50.117178,1,NA,NA,Asfalto,5,4
+25,jul,26/07/2024,R. SÃ£o Miguel c/ viamÃ£o,NA,-29.95245027,-50.11237292,2,NA,NA,Bloquete,3,2
+25,mar,24/03/2025,Av. Rio Grande (mercado super bom),NA,-29.961972,-50.11872,2,NA,NA,Bloquete,5,4
+26,jul,26/07/2024,R. SÃ£o Miguel atrÃ¡s las olas,NA,-29.95292482,-50.11122791,1,NA,NA,Bloquete,3,2
+27,jul,26/07/2024,R. SÃ£o Miguel,NA,-29.95280294,-50.11125686,2,NA,NA,Bloquete,3,2
+11,dez,17/12/2024,R. SaÃ£o Miguel,725,-29.968327,-50.118795,6,NA,NA,Pedra quebrada,2,1
+21,out,14/10/2024,Av. SÃ£o Miguel,1263,-29.963935,-50.117163,2,NA,NA,Bloquete,3,2
+29,nov,15/11/2024,Av. Rio Grande (super bom),NA,-29.961872,-50.118638,2,NA,NA,Asfalto,6,4
+32,out,14/10/2024,Av. Rio grande,3296,-29.957297,-50.116835,2,NA,2,Bloquete,5,4
+8,dez,17/12/2024,R. Julio de Castilhos,729,-29.969885,-50.118535,1,NA,2,Bloquete,3,2
+31,fev,25/02/2025,R uruguaiana c/ viamÃ£o,NA,-29.951907,-50.115612,2,NA,NA,Pedra quebrada,2,1
+32,fev,25/02/2025,R uruguaiana c/viamÃ£o e tancredo,NA,-29.951085,-50.1153,4,NA,NA,Pedra quebrada,2,1
+34,nov,16/11/2024,R. SÃ£o Borja (escola infantil),NA,-29.972537,-50.121118,2,NA,NA,Asfalto,5,4
+35,fev,25/02/2025,R. Passo fundo (praÃ§a),NA,-29.961967,-50.120552,3,NA,NA,Pedra quebrada,2,1
+36,ago,02/08/2024,Av. ViamÃ£o,NA,-29.951668,-50.115108,2,NA,NA,Chao batido,1,1
+36,fev,25/02/2025,R. Passo fundo (praÃ§a),NA,-29.962697,-50.120987,2,NA,NA,Pedra quebrada,2,1
+4,dez,17/12/2024,Av. BEira MAr,272,-29.974063,-50.118477,3,NA,3,Asfalto,6,4
+27,out,14/10/2024,R. Santo Ã‚ngelo,2194,-29.961542,-50.116732,3,NA,1,Pedra quebrada,2,1
+40,ago,02/08/2024,R. uruguaiana c/ alameda Nova p.,NA,-29.967153,-50.121873,2,NA,NA,Pedra quebrada,2,1
+24,set,24/09/2024,Av. Rio Grande,3686,-29.953267,-50.115322,2,NA,3,Pedra quebrada,4,3
+40,fev,25/02/2025,R. Passo fundo c/ santana,NA,-29.974392,-50.125467,1,NA,NA,Pedra quebrada,2,1
+42,mar,24/03/2025,R. Passo fundo (alameda),NA,-29.967062,-50.122755,1,NA,NA,Pedra quebrada,2,1
+47,nov,16/11/2024,R. IraÃ­ (esquina com Bento),NA,-29.971058,-50.124008,2,NA,1,Pedra quebrada,2,1
+7,dez,17/12/2024,R. Julio de Castilhos com alameda,NA,-29.967673,-50.117862,3,2,NA,Pedra quebrada,2,1
+26,out,14/10/2024,R. Santo Ã‚ngelo,2200,-29.960947,-50.116522,1,NA,NA,Bloquete,3,2
+12,out,14/10/2024,R. Julio de Castilhos,1500,-29.964353,-50.116463,3,NA,4,Pedra quebrada,2,1
+56,nov,16/11/2024,R. IraÃ­ com viamÃ£o,NA,-29.950672,-50.117663,1,NA,NA,Chao batido,1,1
+61,fev,25/02/2025,R. Caxias com novo hamburgo,NA,-29.976693,-50.12544,2,NA,NA,Pedra quebrada,2,1
+63,ago,02/08/2024,R.BagÃ©,NA,-29.953145,-50.119175,2,NA,NA,Pedra quebrada,2,1
+22,out,14/10/2024,Av. SÃ£o Miguel,1473,-29.96199,-50.11625,1,NA,1,Bloquete,3,2
+37,dez,19/12/2024,R. IraÃ­ com viamÃ£o,NA,-29.951117,-50.117682,2,NA,NA,Chao batido,1,1
+67,mar,24/03/2025,R. Alegrete com Av. Rio Grande,NA,-29.978397,-50.127058,2,NA,NA,Asfalto,6,4
+12,dez,17/12/2024,R. SaÃ£o Miguel,1214,-29.9645,-50.1176395,4,NA,3,Pedra quebrada,2,1
+72,ago,02/08/2024,R. Alegrete com nÃ£o me toque,NA,-29.952142,-50.121928,3,NA,NA,Asfalto,4,3
+73,fev,26/02/2025,R. Marau (c/ ViamÃ£o),NA,-29.949818,-50.120245,1,NA,NA,Pedra quebrada,2,1
+28,dez,17/12/2024,R. Passo fundo com nÃ£o me toque,NA,-29.953853,-50.117243,2,NA,NA,Pedra quebrada,2,1
+92,set,24/09/2024,Av. NÃ£o me toque,2432,-29.953263,-50.118483,1,NA,NA,Pedra quebrada,3,2
+86,set,24/09/2024,R. canoas (radio),NA,-29.95302,-50.128638,2,NA,2,Asfalto,4,3
+93,set,24/09/2024,Av. NÃ£o me toque (esquina MArau),NA,-29.952545,-50.120867,2,NA,NA,Pedra quebrada,3,2
+18,dez,17/12/2024,Av. Rio grande,3065,-29.958077,-50.117145,2,NA,3,Asfalto,6,4
+14,dez,17/12/2024,R. Santo Ã‚ngelo,2261,-29.96068,-50.116452,2,NA,NA,Pedra quebrada,2,1
+85,set,24/09/2024,R. Canoas,3017,-29.951522,-50.127503,1,NA,NA,Asfalto,4,3
+27,dez,17/12/2024,R. Uruguaiana,2384,-29.952753,-50.11598,2,NA,NA,Pedra quebrada,2,1
+99,dez,20/12/2024,Av. SÃ£o LuÃ­s com beira mar,NA,-29.963668,-50.11486,1,NA,NA,Asfalto,6,4
+99,ago,02/08/2024,Av. SÃ£o luÃ­s c/ canguÃ§u,NA,-29.958788,-50.128363,2,NA,NA,Asfalto,5,4
+5,dez,17/12/2024,Av. BEira MAr com alameda (primeira),NA,-29.96539,-50.114812,2,NA,1,Asfalto,6,4
+16,dez,17/12/2024,R. sÃ£o borja com viamÃ£o,NA,-29.9518,-50.114723,3,NA,NA,Bloquete,3,2
+6,dez,17/12/2024,R. Rolante com nÃ£o me toque,3000,-29.956158,-50.112473,2,NA,NA,Bloquete,3,2
+106,ago,02/08/2024,R. Alegrete c/ porto alegre,NA,-29.975565,-50.127623,1,NA,NA,Asfalto,5,4
+95,dez,19/12/2024,Av. NÃ£o me toque (las olas),NA,-29.955368,-50.111687,1,NA,NA,Asfalto,5,4
+106,mar,24/03/2025,Av. NÃ£o me toque (frente las olas),NA,-29.955468,-50.111297,2,NA,NA,Asfalto,5,4
+107,mar,24/03/2025,Av. NÃ£o me toque com passo fundo,NA,-29.953655,-50.117108,1,NA,NA,Pedra quebrada,2,1
+108,mar,24/03/2025,Av. NÃ£o me toque com Marau,NA,-29.952412,-50.121225,2,NA,NA,Pedra quebrada,3,2
+109,mar,24/03/2025,Av. NÃ£o me toque com TupanciretÃ£,NA,-29.951742,-50.12339,4,NA,NA,Pedra quebrada,3,2
+111,mar,24/03/2025,Av. Carazinho com Rio Grande,NA,-29.957068,-50.116665,4,NA,NA,Pedra quebrada,4,3
+13,dez,17/12/2024,R. ViamÃ£o (atÃ¡s las olas),NA,-29.952612,-50.111133,3,NA,NA,Bloquete,4,1
+112,fev,26/02/2036,Av. Carazinho com Santo Ã¢ngelo,NA,-29.957617,-50.114498,2,NA,NA,Pedra quebrada,3,2
+113,fev,26/02/2037,Av. NÃ£o me toque com muÃ§um,NA,-29.95261,-50.12095,5,NA,NA,Pedra quebrada,3,2
+114,mar,24/03/2025,Av. sÃ£o LuÃ­s com IraÃ­,NA,-29.961083,-50.12141,1,NA,NA,Asfalto,5,4
+11,out,14/10/2024,R. Julio de Castilhos,1660,-29.962118,-50.11548,3,NA,NA,Pedra quebrada,2,1
+115,fev,26/02/2025,Beco da servidÃ£o,NA,-29.948703,-50.132202,2,NA,NA,Chao batido,1,1
+115,set,25/09/2024,Beco do Ivo,820,-29.949845,-50.132063,1,NA,NA,Chao batido,1,1
+116,fev,26/02/2025,Beco do Ivo,NA,-29.949325,-50.132085,2,NA,NA,Chao batido,1,1
+116,mar,24/03/2025,Av. Garibaldi com julio de castilhos,NA,-29.966192,-50.117377,2,NA,NA,Asfalto,5,4
+23,out,14/10/2024,Av. SÃ£o Miguel,1700,-29.959973,-50.115338,2,NA,1,Bloquete,3,2
+118,nov,17/11/2024,Av. ViamÃ£o,NA,-29.950233,-50.119148,4,NA,NA,Pedra quebrada,3,2
+118,fev,26/02/2025,Av. Garibaldi com Julio de Castilho,NA,-29.96616,-50.117557,3,NA,NA,Asfalto,5,4
+118,mar,24/03/2025,Av. Garibaldi com BagÃ©,NA,-29.964827,-50.122927,1,NA,NA,Asfalto,5,4
+31,out,14/10/2024,Av. Rio grande,3696,-29.95313,-50.11529,2,NA,NA,Bloquete,5,4
+119,nov,17/11/2024,Av. NÃ£o me toque com julio de castilhos,NA,-29.95291,-50.119573,1,NA,NA,Pedra quebrada,3,2
+92,dez,19/12/2024,R. MArau,668,-29.96817,-50.127627,2,NA,1,Pedra quebrada,2,1
+119,fev,26/02/2025,Av. SÃ£o LuÃ­s com SÃ£o Miguel,NA,-29.963025,-50.116522,3,NA,NA,Asfalto,5,4
+119,mar,24/03/2025,Av. Garibaldi com Esteio,NA,-29.96451,-50.124297,1,NA,NA,Asfalto,5,4
+20,dez,17/12/2024,Av. Rio grande,2526,,,1,NA,1,Asfalto,6,4
+120,fev,26/02/2025,Av. Santa Rosa c/ sÃ£o miguel,NA,-29.969318,-50.119682,4,NA,NA,Asfalto,5,4
+120,mar,24/03/2025,Av. Garibaldi com MuÃ§um,NA,-29.964122,-50.125858,2,NA,NA,Asfalto,5,4
+121,nov,17/11/2024,Av. NÃ£o me toque esquina com marau,NA,-29.950783,-50.12659,2,NA,NA,Pedra quebrada,3,2
+122,nov,17/11/2024,Av. NÃ£o me toque esquina com canoas,NA,-29.95055,-50.127263,2,NA,1,Asfalto,5,4
+122,fev,26/02/2025,Av. Nova petrÃ³polis com TupanciretÃ£,NA,-29.966613,-50.12935,1,NA,NA,Bloquete,3,2
+122,mar,24/03/2025,Av. Nova petrÃ³polis com CanguÃ§u,NA,-29.966682,-50.12876,3,NA,NA,Bloquete,3,2
+123,fev,26/02/2025,R. Bento gonÃ§alves com sÃ£o gabriel,NA,-29.970447,-50.125585,2,NA,NA,Pedra quebrada,2,1
+123,mar,24/03/2025,Av. Nova petrÃ³polis com MuÃ§um,NA,-29.966788,-50.126447,3,NA,NA,Pedra quebrada,2,1
+124,fev,26/02/2025,R. Bento com passo fundo,NA,-29.971153,-50.123578,3,NA,NA,Pedra quebrada,2,1
+125,mar,24/03/2025,R. Sapiranga com TupanciretÃ£,NA,-29.971065,-50.130025,2,NA,NA,Bloquete,3,2
+126,nov,17/11/2024,Av. SAnta rosa (braÃ§o morto),NA,-29.969305,-50.120943,1,NA,2,Asfalto,5,4
+126,fev,26/02/2025,R. Sapiranga com tupanciretÃ£,NA,-29.971098,-50.129197,2,NA,NA,Bloquete,3,2
+126,mar,24/03/2025,R. SApirando com Cruz alta,NA,-29.971053,-50.131072,2,NA,NA,Bloquete,3,2
+127,nov,17/11/2024,R. Sapiranga ocm cruz alta,NA,-29.971107,-50.130907,3,NA,NA,Bloquete,3,2
+128,fev,27/02/2025,Av. Santa rosa (campo escola santa catarina),NA,-29.969488,-50.136245,2,NA,NA,Asfalto,6,4
+128,mar,24/03/2025,Av. Santa rosa com uruguaiana,NA,-29.969287,-50.122388,2,NA,NA,Asfalto,5,4
+129,mar,24/03/2025,Av. Santa rosa (casa rosa - BraÃ§o morto),NA,-29.969322,-50.12118,1,NA,NA,Asfalto,5,4
+130,nov,17/11/2024,R. Bento gonÃ§alves com santana,NA,-29.971508,-50.122635,2,NA,NA,Pedra quebrada,2,1
+130,fev,27/02/2025,R. Davi Canabarro com Carazinho,NA,-29.9562,-50.11892,3,NA,NA,Pedra quebrada,2,1
+134,mar,24/03/2025,R. Bento GonÃ§alves com BagÃ©,NA,-29.970705,-50.124762,1,NA,NA,Pedra quebrada,2,1
+136,mar,24/03/2025,R. SAntana com Passo fundo,NA,-29.973128,-50.12424,2,NA,NA,Pedra quebrada,2,1
+137,mar,24/03/2025,Beco da SolidÃ£o,NA,-29.949233,-50.131288,1,NA,NA,Chao batido,1,1
+138,mar,24/03/2025,R. CapÃ£o da Canoa com Cidreira,NA,-29.951858,-50.130475,1,NA,NA,Asfalto,4,3
+139,mar,24/03/2025,Av. Santa Rosa (PÃ¡tio da escola Santa Catarina),NA,-29.969473,-50.136208,1,NA,NA,Asfalto,6,4
+140,mar,24/03/2025,R. SÃ£o SebastiÃ£o com Santa Maria,NA,-29.974003,-50.135528,2,NA,NA,Pedra quebrada,2,1
+144,ago,06/08/2024,R Sapiranga,NA,-29.9711,-50.130787,1,NA,NA,Bloquete,3,2
+147,nov,18/11/2024,Av. Porto alegre (cantinho fezli,NA,-29.975722,-50.124675,4,NA,NA,Asfalto,5,4
+150,mar,24/03/2025,Av. Porto Alegre (Cantinho feliz),NA,-29.975693,-50.124765,3,NA,NA,Asfalto,5,4
+152,mar,24/03/2025,R. Novo hamburgo,NA,-29.977845,-50.128383,2,NA,NA,Pedra quebrada,2,1
+8,out,14/10/2024,Av. Beira mar c/ alameda,NA,-29.965276,-50.114752,0,0,0,Asfalto,6,4
+30,out,14/10/2024,R. SÃ£o Borja com viamÃ£o,NA,-29.952115,-50.114153,2,NA,2,Bloquete,3,2
+25,out,14/10/2024,R. Santo Ã‚ngelo com viamÃ£o,2236,-29.951525,-50.112958,1,NA,NA,Chao batido,1,1
+158,mar,24/03/2025,R. SÃ£o leopoldo (Beach Burguer),NA,-29.978757,-50.12788,4,NA,NA,Pedra quebrada,2,1
+9,out,14/10/2024,Av. nÃ£o me toque,NA,-29.955458,-50.111577,2,NA,NA,Asfalto,5,4
+24,out,14/10/2024,R. ViamÃ£o (atrÃ¡s do las olas),NA,-29.952672,-50.111127,3,4,NA,Bloquete,4,1
+162,nov,18/11/2024,R. Manuel Martins cardoso (marina),NA,-29.948273,-50.131235,1,NA,NA,Bloquete,2,1
+163,nov,18/11/2024,R. Manuel Martins cardoso (Marina),NA,-29.94875,-50.130217,1,NA,NA,Bloquete,2,1
+51,mar,24/03/2025,R. Esteio,NA,-29.955525,-50.120785,1,NA,NA,Pedra quebrada,2,1
+116,set,25/09/2024,Beco da servidÃ£o,NA,-29.949218,-50.131228,1,NA,NA,Chao batido,1,1
+26,set,24/09/2024,Av. Rio Grande,2816,NA,NA,2,NA,NA,Asfalto,5,4
+3,mar,24/03/2025,Av. Beira mar (alameda),NA,-29.965455,-50.114832,1,NA,NA,Asfalto,5,4
+155,nov,18/11/2024,R. Sombrio (bequinho),NA,-29.961903,-50.135797,2,NA,1,Bloquete,3,2

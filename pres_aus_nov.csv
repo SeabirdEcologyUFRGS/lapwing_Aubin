@@ -1,0 +1,230 @@
+﻿Ponto;Mes;Data;Rua;Numero;Latitude;Longitude;Adultos;Ovos;Jovens;Pavimento;Pontuacao_bruta;Trafego;Ninho
+99;nov;17/11/2024;R. Erechim com Rio pardo;77;-29.973392;-50.131305;2;NA;NA;Asfalto;4;3;1
+132;nov;17/11/2024;R. Cruz alta;120;-29.975067;-50.130085;2;NA;1;Bloquete;3;2;1
+6;nov;15/11/2024;R. Rolante;124;-29.974925;-50.12018;2;NA;NA;Bloquete;3;2;1
+78;nov;16/11/2024;R. BagÃ©;124;-29.971533;-50.125092;2;NA;2;Pedra quebrada;2;1;1
+1;nov;15/11/2024;Av. Rio Grande;140;-29.980568;-50.131302;3;4;NA;Asfalto;6;4;1
+133;nov;17/11/2024;R. GRavataÃ­;153;-29.97494;-50.128027;2;NA;NA;Pedra quebrada;2;1;1
+154;nov;18/11/2024;R. Pelotas;154;-29.979235;-50.133395;2;NA;NA;Pedra quebrada;2;1;1
+157;nov;18/11/2024;R. Santa Maria;174;-29.978235;-50.13464;2;NA;2;Bloquete;3;2;1
+150;nov;18/11/2024;R. SÃ£o sebastiÃ£o do caÃ­;182;-29.978418;-50.131205;3;NA;NA;Pedra quebrada;2;1;1
+55;nov;16/11/2024;R. Davi Canabarro;192;-29.962128;-50.12124;2;NA;1;Pedra quebrada;2;1;1
+158;nov;18/11/2024;R. Campo Bom;204;-29.971815;-50.136035;2;NA;2;Asfalto;4;3;1
+54;nov;16/11/2024;R. Davi Canabarro;224;-29.96168;-50.121177;2;NA;1;Pedra quebrada;2;1;1
+111;nov;17/11/2024;R. Sobradinho (frente ginÃ¡sio;230;-29.967443;-50.133302;4;NA;1;Asfalto;4;3;1
+100;nov;17/11/2024;R. Erechim;268;-29.971813;-50.131555;2;NA;NA;Pedra quebrada;2;1;1
+4;nov;15/11/2024;Av. Beira Mar;272;-29.973742;-50.118755;3;4;NA;Asfalto;6;4;1
+66;nov;16/11/2024;R. MArau (pracinha);288;-29.97176;-50.127518;2;NA;4;Pedra quebrada;2;1;1
+73;nov;16/11/2024;R. MuÃ§um (pracinha);301;-29.969528;-50.127202;2;NA;2;Pedra quebrada;2;1;1
+2;nov;15/11/2024;Av. Rio Grande;316;-29.979715;-50.129557;2;4;NA;Asfalto;6;4;1
+53;nov;16/11/2024;R. Davi Canabarro;318;-29.96056;-50.120657;2;NA;NA;Pedra quebrada;2;1;1
+46;nov;16/11/2024;R. Passo Fundo;322;-29.971952;-50.123498;2;NA;1;Pedra quebrada;2;1;1
+116;nov;17/11/2024;R. Bom jesus;341;-29.953893;-50.129322;3;1;1;Asfalto;4;3;1
+90;nov;16/11/2024;R. TupanciretÃ£;356;-29.970962;-50.130115;2;NA;1;Bloquete;3;2;1
+159;nov;18/11/2024;R. Santa Maria;404;-29.976062;-50.1352;2;NA;NA;Bloquete;3;2;1
+153;nov;18/11/2024;R. Pelotas;409;-29.977482;-50.131862;2;NA;NA;Pedra quebrada;2;1;1
+79;nov;16/11/2024;R. CanguÃ§u;425;-29.970298;-50.129373;2;NA;NA;Pedra quebrada;2;1;1
+91;nov;16/11/2024;R. R. Cruz alta;477;-29.971632;-50.130752;3;NA;1;Bloquete;3;2;1
+117;nov;17/11/2024;R. Canoas (radio);480;-29.952583;-50.12831;2;3;NA;Asfalto;4;3;1
+52;nov;16/11/2024;R. Davi Canabarro;485;-29.959583;-50.120262;2;2;NA;Pedra quebrada;2;1;1
+145;nov;18/11/2024;Av. Porto alegre;550;-29.976588;-50.13078;2;NA;NA;Asfalto;5;4;1
+48;nov;16/11/2024;R. IraÃ­;604;-29.967703;-50.123708;2;NA;NA;Pedra quebrada;2;1;1
+37;nov;16/11/2024;R. Uruguaiana;638;-29.967758;-50.122028;2;NA;NA;Pedra quebrada;2;1;1
+136;nov;17/11/2024;R. Santo antÃ´nio;648;-29.974608;-50.125128;2;NA;2;Pedra quebrada;2;1;1
+67;nov;16/11/2024;R. MArau;653;-29.968563;-50.127767;2;3;NA;Bloquete;3;2;1
+101;nov;17/11/2024;R. GetÃºlio Vargas;690;-29.968548;-50.131928;2;NA;1;Bloquete;3;2;1
+15;nov;15/11/2024;Av. SÃ£o Miguel;725;-29.968392;-50.118743;2;NA;NA;Pedra quebrada;2;1;1
+109;nov;17/11/2024;R. Lagoa Vermelha;729;-29.967688;-50.132367;2;NA;1;Pedra quebrada;2;1;1
+11;nov;15/11/2024;R. Julio de Castilhos;730;-29.970003;-50.11857;2;NA;2;Bloquete;3;2;1
+76;nov;16/11/2024;R. BagÃ©;768;-29.965178;-50.123782;2;NA;NA;Pedra quebrada;2;1;1
+161;nov;18/11/2024;Beco do Ivo;778;-29.949437;-50.132062;2;NA;NA;Chao batido;1;1;1
+72;nov;16/11/2024;R. MuÃ§um;824;-29.966885;-50.126283;2;NA;2;Pedra quebrada;2;1;1
+102;nov;17/11/2024;R. GetÃºlio Vargas;834;-29.967038;-50.131283;2;NA;NA;Bloquete;3;2;1
+77;nov;16/11/2024;R. BagÃ©;839;-29.968528;-50.124678;3;NA;NA;Pedra quebrada;2;1;1
+16;nov;15/11/2024;Av. SÃ£o Miguel;845;-29.967462;-50.11849;3;3;NA;Pedra quebrada;2;1;1
+35;nov;16/11/2024;R. SÃ£o Borja;848;-29.971508;-50.120812;2;NA;NA;Bloquete;3;2;1
+3;nov;15/11/2024;Av. Rio Grande;860;-29.97765;-50.124438;2;4;NA;Asfalto;6;4;1
+68;nov;16/11/2024;R. MArau;870;-29.96626;-50.126807;2;NA;1;Bloquete;3;2;1
+152;nov;18/11/2024;R. Pelotas;937;-29.975033;-50.136265;2;NA;NA;Bloquete;3;2;1
+146;nov;18/11/2024;Av. Porto alegre;975;-29.975887;-50.126405;2;3;NA;Asfalto;5;4;1
+103;nov;17/11/2024;R. GetÃºlio Vargas;1004;-29.964945;-50.130373;2;NA;3;Bloquete;3;2;1
+44;nov;16/11/2024;R. Passo Fundo;1022;-29.966088;-50.122448;4;NA;NA;Pedra quebrada;2;1;1
+17;nov;15/11/2024;Av. SÃ£o Miguel;1037;-29.965913;-50.118;2;3;NA;Bloquete;3;2;1
+13;nov;15/11/2024;R. Santo Ã‚ngelo;1080;-29.970632;-50.119948;4;NA;NA;Asfalto;4;3;1
+49;nov;16/11/2024;R. IraÃ­;1097;-29.962347;-50.122043;2;NA;1;Pedra quebrada;2;1;1
+120;nov;17/11/2024;Av. NÃ£o me toque;1106;-29.951682;-50.123683;3;NA;NA;Pedra quebrada;3;2;1
+88;nov;16/11/2024;R. TupanciretÃ£;1108;-29.964157;-50.128403;2;NA;NA;Bloquete;3;2;1
+14;nov;15/11/2024;R. Alvorada;1110;-29.970115;-50.119343;2;NA;1;Bloquete;2;1;1
+140;nov;17/11/2024;R. Rio Pardo;1110;-29.973507;-50.130578;2;NA;2;Asfalto;4;3;1
+69;nov;16/11/2024;R. MArau;1138;-29.965292;-50.126398;3;NA;NA;Bloquete;3;2;1
+65;nov;16/11/2024;R. Alegrete;1204;-29.968132;-50.128468;2;NA;1;Asfalto;4;3;1
+81;nov;16/11/2024;R. CanguÃ§u;1294;-29.962807;-50.126958;3;4;1;Bloquete;3;2;1
+112;nov;17/11/2024;R. Sobradinho;1336;-29.965643;-50.1323;2;NA;NA;Asfalto;4;3;1
+70;nov;16/11/2024;R. MArau;1343;-29.9635;-50.12565;2;NA;NA;Bloquete;3;2;1
+59;nov;16/11/2024;R. BagÃ©;1360;-29.959835;-50.12181;2;NA;NA;Pedra quebrada;2;1;1
+71;nov;16/11/2024;R. MArau;1397;-29.963272;-50.125547;2;NA;NA;Bloquete;3;2;1
+87;nov;16/11/2024;R. TupanciretÃ£;1423;-29.961757;-50.12744;4;NA;NA;Bloquete;3;2;1
+60;nov;16/11/2024;R. Esteio;1451;-29.961112;-50.122987;2;NA;3;Pedra quebrada;2;1;1
+93;nov;16/11/2024;R. R. Cruz alta;1455;-29.962103;-50.128335;2;NA;NA;Bloquete;3;2;1
+113;nov;17/11/2024;R. Sobradinho;1464;-29.964597;-50.131867;3;NA;4;Asfalto;4;3;1
+19;nov;15/11/2024;Av. SÃ£o Miguel;1473;-29.962288;-50.11615;3;NA;NA;Pedra quebrada;2;1;1
+61;nov;16/11/2024;R. MuÃ§um;1491;-29.961288;-50.123927;2;NA;1;Bloquete;3;2;1
+128;nov;17/11/2024;R. Bento gonÃ§alves;1494;-29.970485;-50.12549;2;NA;1;Pedra quebrada;2;1;1
+139;nov;17/11/2024;R. Rio Pardo;1548;-29.973085;-50.127175;3;NA;NA;Asfalto;4;3;1
+86;nov;16/11/2024;R. TupanciretÃ£;1563;-29.960368;-50.126842;3;NA;NA;Bloquete;3;2;1
+39;nov;16/11/2024;R. Uruguaiana;1588;-29.960863;-50.119142;2;NA;NA;Pedra quebrada;2;1;1
+82;nov;16/11/2024;R. CanguÃ§u;1599;-29.960892;-50.126155;2;NA;NA;Bloquete;3;2;1
+105;nov;17/11/2024;R. GetÃºlio Vargas;1605;-29.960465;-50.12853;2;NA;NA;Bloquete;3;2;1
+129;nov;17/11/2024;R. Bento gonÃ§alves;1609;-29.97089;-50.124305;2;NA;NA;Pedra quebrada;2;1;1
+32;nov;15/11/2024;Av. Rio Grande;1620;-29.97125;-50.121487;2;NA;NA;Asfalto;6;4;1
+8;nov;15/11/2024;R. Julio de Castilhos;1680;-29.961692;-50.115285;2;NA;NA;Pedra quebrada;2;1;1
+83;nov;16/11/2024;R. CanguÃ§u;1720;-29.959975;-50.125788;2;NA;1;Bloquete;3;2;1
+138;nov;17/11/2024;R. Rio Pardo;1727;-29.973382;-50.125643;2;NA;NA;Asfalto;4;3;1
+31;nov;15/11/2024;Av. Rio Grande;1765;-29.9698;-50.12139;2;NA;2;Asfalto;6;4;1
+26;nov;15/11/2024;R. SÃ£o Borja;1788;-29.965007;-50.119368;2;NA;NA;Bloquete;3;2;1
+84;nov;16/11/2024;R. CanguÃ§u;1823;-29.958988;-50.125382;2;NA;NA;Bloquete;3;2;1
+106;nov;17/11/2024;R. Lagoa Vermelha;1832;-29.957913;-50.128332;2;NA;2;Pedra quebrada;2;1;1
+95;nov;16/11/2024;R. R. Cruz alta;1878;-29.958125;-50.126747;2;NA;NA;Bloquete;3;2;1
+20;nov;15/11/2024;Av. SÃ£o Miguel;1946;-29.958305;-50.114652;2;NA;3;Bloquete;3;2;1
+123;nov;17/11/2024;Av. SÃ£o LuÃ­s;2026;-29.958612;-50.129178;2;NA;NA;Asfalto;5;4;1
+21;nov;15/11/2024;Av. SÃ£o Miguel;2075;-29.956127;-50.11385;2;NA;NA;Pedra quebrada;2;1;1
+64;nov;16/11/2024;R. Marau;2092;-29.956678;-50.122835;2;NA;NA;Bloquete;3;2;1
+58;nov;16/11/2024;R. BagÃ©;2098;-29.9578;-50.120992;2;NA;1;Pedra quebrada;2;1;1
+41;nov;16/11/2024;R. Passo Fundo;2275;-29.95484;-50.117612;2;NA;NA;Pedra quebrada;2;1;1
+98;nov;16/11/2024;R. R. Cruz alta;2329;-29.953783;-50.125;2;NA;NA;Pedra quebrada;2;1;1
+40;nov;16/11/2024;R. Uruguaiana;2348;-29.953062;-50.116068;2;NA;NA;Pedra quebrada;2;1;1
+28;nov;15/11/2024;Av. Rio Grande;3008;-29.958758;-50.117388;2;NA;1;Bloquete;5;4;1
+5;nov;15/11/2024;Av. NÃ£o me toque (las olas);NA;-29.95534;-50.1121;2;NA;NA;Asfalto;5;4;1
+7;nov;15/11/2024;R. Rolante (alameda);NA;-29.965022;-50.115907;3;NA;2;Bloquete;3;2;1
+10;nov;15/11/2024;R. Julio de Castilhos (alameda braÃ§o);NA;-29.967655;-50.117805;3;4;NA;Pedra quebrada;2;1;1
+18;nov;15/11/2024;Av. SÃ£o Miguel (alameda);NA;-29.964543;-50.117343;4;NA;3;Bloquete;3;2;1
+29;nov;15/11/2024;Av. Rio Grande (super bom);NA;-29.961872;-50.118638;2;NA;NA;Asfalto;6;4;1
+34;nov;16/11/2024;R. SÃ£o Borja (escola infantil);NA;-29.972537;-50.121118;2;NA;NA;Asfalto;5;4;1
+47;nov;16/11/2024;R. IraÃ­ (esquina com Bento);NA;-29.971058;-50.124008;2;NA;1;Pedra quebrada;2;1;1
+118;nov;17/11/2024;Av. ViamÃ£o;NA;-29.950233;-50.119148;4;NA;NA;Pedra quebrada;3;2;1
+121;nov;17/11/2024;Av. NÃ£o me toque esquina com marau;NA;-29.950783;-50.12659;2;NA;NA;Pedra quebrada;3;2;1
+122;nov;17/11/2024;Av. NÃ£o me toque esquina com canoas;NA;-29.95055;-50.127263;2;NA;1;Asfalto;5;4;1
+127;nov;17/11/2024;R. Sapiranga ocm cruz alta;NA;-29.971107;-50.130907;3;NA;NA;Bloquete;3;2;1
+130;nov;17/11/2024;R. Bento gonÃ§alves com santana;NA;-29.971508;-50.122635;2;NA;NA;Pedra quebrada;2;1;1
+147;nov;18/11/2024;Av. Porto alegre (cantinho fezli;NA;-29.975722;-50.124675;4;NA;NA;Asfalto;5;4;1
+155;nov;18/11/2024;R. Sombrio (bequinho);NA;-29.961903;-50.135797;2;NA;1;Bloquete;3;2;1
+NA;NA;NA;Av. Beira Mar;1880;-29.959264;-50.112572;0;0;0;Asfalto;5;4;0
+NA;NA;NA;Av. Beira Mar;850;-29.96853;-50.115964;0;0;0;Asfalto;5;4;0
+NA;NA;NA;Av. Caxias;12;-29.960964;-50.113326;0;0;0;Asfalto;5;4;0
+NA;NA;NA;Av. Caxias;150;-29.96053;-50.114655;0;0;0;Asfalto;5;4;0
+NA;NA;NA;Av. Garibaldi;1028;-29.964564;-50.124635;0;0;0;Asfalto;5;4;0
+NA;NA;NA;Av. Não me toque;NA;-29.954032;-50.11649;0;0;0;Pedra quebrada;4;3;0
+NA;NA;NA;Av. Nova Petrópolis;1056;-29.966519;-50.12942;0;0;0;Bloquete;3;3;0
+NA;NA;NA;Av. Paraguassú;NA;-29.980755;-50.132539;0;0;0;Asfalto;7;5;0
+NA;NA;NA;Av. Paraguassú;3123;-29.952671;-50.130021;0;0;0;Asfalto;7;5;0
+NA;NA;NA;Av. Paraguassú;3195;-29.952575;-50.129972;0;0;0;Asfalto;7;5;0
+NA;NA;NA;Av. Paraguassú;779;-29.974673;-50.133693;0;0;0;Asfalto;7;5;0
+NA;NA;NA;Av. Porto Alegre;1138;-29.975243;-50.124636;0;0;0;Asfalto;5;4;0
+NA;NA;NA;Av. Porto Alegre;836;-29.975685;-50.127796;0;0;0;Asfalto;5;4;0
+NA;NA;NA;Av. Porto Alegre;332;-29.976479;-50.13299;0;0;0;Asfalto;5;4;0
+NA;NA;NA;Av. Rio Grande;1964;-29.968235;-50.121229;0;0;0;Asfalto;6;4;0
+NA;NA;NA;Av. Rio Grande;690;-29.978374;-50.125892;0;0;0;Asfalto;6;4;0
+NA;NA;NA;Av. Rio Grande;1060;-29.976244;-50.123443;0;0;0;Asfalto;6;4;0
+NA;NA;NA;Av. Rio Grande;2600;-29.962666;-50.119123;0;0;0;Bloquete;5;4;0
+NA;NA;NA;Av. Rio Grande;2787;-29.960833;-50.11824;0;0;0;Asfalto;6;4;0
+NA;NA;NA;Av. Rio GRande;3654;-29.952088;-50.114844;0;0;0;Pedra quebrada;4;3;0
+NA;NA;NA;Av. Rio Grande;3509;-29.954942;-50.115912;0;0;0;Bloquete;5;4;0
+NA;NA;NA;Av. Santa Rosa;495;-29.969121;-50.132652;0;0;0;Asfalto;5;4;0
+NA;NA;NA;Av. São Luís;1041;-29.960399;-50.123472;0;0;0;Asfalto;5;4;0
+NA;NA;NA;Av. Viamão;NA;-29.949856;-50.120275;0;0;0;Pedra quebrada;3;3;0
+NA;NA;NA;Av. Viamão;NA;-29.948482;-50.123902;0;0;0;Asfalto;5;4;0
+NA;NA;NA;Av. Viamão;NA;-29.949278;-50.121682;0;0;0;Pedra quebrada;3;3;0
+NA;NA;NA;Av. São Luís;688;-29.95931;-50.126674;0;0;0;Asfalto;5;4;0
+NA;NA;NA;Beco do Ivo;800;-29.949655;-50.130622;0;0;0;Chão Batido;1;1;0
+NA;NA;NA;R. 4;2180;-29.963613;-50.136601;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Alegrete;1618;-29.964419;-50.126874;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Alegrete;916;-29.969989;-50.128757;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Alegrete;2040;-29.961557;-50.12564;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Alegrete;3320;-29.950975;-50.121539;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. Anita Garibaldi;175;-29.966618;-50.137258;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Araranguá;600;-29.965484;-50.135968;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Bagé;2530;-29.954306;-50.11959;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Bom Jesus;73;-29.957505;-50.130625;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Cachoeira do sul ;192;-29.978178;-50.133627;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. Campo Bom;59;-29.971833;-50.134777;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Capão da Canoa;534;-29.952472;-50.132088;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Capão da Canoa;58;-29.953903;-50.132883;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Carlos Celso;15;-29.950614;-50.128742;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Davi Canabarro;899;-29.955676;-50.1187;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. Dom Pedrito;110;-29.9742;-50.13067;0;0;0;Pedra quebrada;1;1;0
+NA;NA;NA;R. Erechim;571;-29.96958;-50.131926;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. Esteio;100;-29.9712;-50.127061;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. Esteio;2053;-29.956863;-50.121304;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. Esteio;1293;-29.962692;-50.123621;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. Florianópolis;322;-29.967518;-50.136897;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Herval;2128;-29.957269;-50.129743;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Herval;2319;-29.955221;-50.128911;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Iraí;1360;-29.960555;-50.12138;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. Iraí;864;-29.965086;-50.122961;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. Iraí;367;-29.969637;-50.123963;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. Ivoti;427;-29.953743;-50.132071;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Ivoti;628;-29.952202;-50.130846;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Jaguarão;258;-29.975568;-50.134097;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. Júlio de Castilhos;803;-29.969309;-50.118276;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. Júlio de Castilhos;344;-29.972561;-50.119704;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. Júlio de Castilhos;2140;-29.957625;-50.113754;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. Júlio de Castilhos;117;-29.974852;-50.120902;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. Maquiné;199;-29.97054;-50.136104;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Marau;1910;-29.958441;-50.123634;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. Marau;429;-29.970352;-50.127823;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. Marau;778;-29.967639;-50.12743;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. Montenegro;204;-29.976871;-50.127113;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. Muçum;3041;-29.954098;-50.1211;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. Muçum;1339;-29.963095;-50.124663;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. Nicolau II;NA;-29.951345;-50.119975;0;0;0;Pedra quebrada;2;1;0
+NA;NA;NA;R. Rio Pardo;737;-29.973043;-50.134882;0;0;0;Asfalto;5;4;0
+NA;NA;NA;R. Rio Pardo;888;-29.973217;-50.133029;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Rolante;892;-29.968343;-50.117256;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. Santana;1646;-29.973295;-50.123895;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. Santo Ângelo;868;-29.97221;-50.12026;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. Santo Ângelo;1796;-29.96495;-50.118573;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. Santo Ângelo;2651;-29.956767;-50.114932;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. Santo Antonio;343;-29.973977;-50.127816;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. São Borja;2245;-29.962044;-50.117856;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. São Borja;2688;-29.95795;-50.116134;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. São Borja;2402;-29.960776;-50.117306;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. São Gabriel;545;-29.967487;-50.12536;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. São Miguel;1311;-29.963367;-50.116647;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. São Miguel;NA;-29.95396;-50.113087;0;0;0;Chão batido;1;1;0
+NA;NA;NA;R. São Sebastião do Caí;743;-29.97429;-50.132583;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. Sapiranga;235;-29.971126;-50.135542;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. Sobradinho;2468;-29.95394;-50.127536;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Sobradinho;2309;-29.956195;-50.128508;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Sobradinho;2492;-29.958;-50.127172;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Sombrio;67;-29.962396;-50.134053;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Taquara;888;-29.968535;-50.116693;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Taquara;636;-29.970402;-50.117356;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Taquara;503;-29.971721;-50.117873;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Torres;28;-29.954086;-50.13378;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Tupanciretã;1861;-29.957778;-50.125764;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. Uruguaiana;54;-29.973246;-50.123131;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. Uruguaiana;1043;-29.964248;-50.120839;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;Av. Carazinho;1999;-29.95532;-50.122329;0;0;0;Pedra quebrada;3;3;0
+NA;NA;NA;Av. Carazinho;254;-29.957946;-50.113631;0;0;0;Pedra quebrada;3;3;0
+NA;NA;NA;Av. Carazinho;1849;-29.95577;-50.120812;0;0;0;Pedra quebrada;3;3;0
+NA;NA;NA;Av. Carazinho;1288;-29.9575;-50.115388;0;0;0;Pedra quebrada;3;3;0
+NA;NA;NA;Av. São Luís;1411;-29.961429;-50.119882;0;0;0;Asfalto;5;4;0
+NA;NA;NA;Av. Tramandaí;628;-29.978458;-50.135595;0;0;0;Asfalto;5;4;0
+NA;NA;NA;R. Alegrete;1885;-29.962877;-50.126184;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Capão da Canoa ;686;-29.951398;-50.131026;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Frederico W.;617;-29.9608;-50.129707;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. Getúlio Vargas;2830;-29.948843;-50.124094;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;Av. Viamão;NA;-29.951525;-50.116136;0;0;0;Bloquete;4;3;0
+NA;NA;NA;R. Getúlio Vargas;2385;-29.953173;-50.1256;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. Getúlio Vargas;1929;-29.957519;-50.127282;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. Herval;1454;-29.962395;-50.131812;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Herval;3017;-29.95155;-50.127485;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Lagoa Vermelha;486;-29.969884;-50.132757;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. Passo Fundo ;1869;-29.958549;-50.118948;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. Pelotas;573;-29.975356;-50.132534;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Rio Pardo;434;-29.973368;-50.136961;0;0;0;Asfalto;4;3;0
+NA;NA;NA;R. Rolante;406;-29.972775;-50.119102;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. Santa Cruz do Sul;336;-29.977633;-50.129623;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. Santo ângelo;1831;-29.963834;-50.117976;0;0;0;Pedra quebrada;2;2;0
+NA;NA;NA;R. São Borja;2845;-29.956668;-50.115675;0;0;0;Bloquete;3;3;0
+NA;NA;NA;R. Tupanciretã;673;-29.968109;-50.130037;0;0;0;Bloquete;3;3;0
